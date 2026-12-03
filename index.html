@@ -1,0 +1,2485 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4A0C22">
+  <meta name="description" content="Proposta de identidade visual e presença digital para o Studio Rayane Medeiros: uma marca consistente, site próprio e caminho simples até o agendamento.">
+  <title>Studio Rayane Medeiros · Identidade Visual &amp; Presença Digital | e72</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-sand: #F4ECE3;
+      --bg-sand-deep: #EAE0D4;
+      --surface: #FFFDFB;
+      --surface-warm: #FAF4ED;
+      --wine: #4A0C22;
+      --wine-mid: #741538;
+      --crimson: #C41E4A;
+      --crimson-vivid: #E02458;
+      --crimson-dark: #941336;
+      --rose-tint: #FCE5EB;
+      --champagne: #E8C5A5;
+      --ink: #2D131D;
+      --muted: #674D57;
+      --line: rgba(116, 21, 56, 0.14);
+      --e72-orange: #F25400;
+      --shadow-soft: 0 12px 32px rgba(74, 12, 34, 0.08);
+      --shadow-strong: 0 22px 50px rgba(74, 12, 34, 0.22);
+      --grad-wine: linear-gradient(145deg, #4A0C22 0%, #7C1438 56%, #BD1D4B 100%);
+      --sand-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 74px; }
+    body {
+      background: var(--bg-sand);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.56;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    body.menu-open, body.lightbox-open { overflow: hidden; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    button { cursor: pointer; border: none; background: none; }
+    svg.icon { width: 20px; height: 20px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .container { width: min(1100px, calc(100% - 30px)); margin: 0 auto; }
+
+    /* ================= HEADER ================= */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(244, 236, 227, 0.92);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .progress {
+      position: absolute; left: 0; bottom: -1px; height: 3px; width: var(--p, 0%);
+      background: linear-gradient(90deg, var(--crimson), var(--e72-orange));
+      border-radius: 0 3px 3px 0;
+    }
+    .topbar-inner { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .brand-group { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .e72-badge { display: inline-flex; align-items: center; flex-shrink: 0; }
+    .e72-badge img { height: 36px; width: auto; }
+    .brand-divider { display: none; width: 1px; height: 24px; background: var(--line); flex-shrink: 0; }
+    .brand-title { display: none; font-family: var(--font-serif); font-weight: 700; font-size: 18px; color: var(--wine); white-space: nowrap; }
+    .nav-desktop { display: none; }
+    .header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+    .now-label {
+      position: relative; font-size: 12px; font-weight: 800; letter-spacing: .02em;
+      color: var(--crimson); padding: 5px 1px 6px; white-space: nowrap;
+    }
+    .now-label::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2.5px; border-radius: 3px;
+      background: var(--crimson); transform-origin: left; animation: underlineIn .4s var(--ease);
+    }
+    @keyframes underlineIn { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+    .hamburger {
+      width: 42px; height: 42px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+    }
+    .hamburger span { width: 18px; height: 2px; background: var(--wine); border-radius: 2px; transition: transform .26s ease, opacity .26s ease; }
+    .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      position: fixed; inset: 65px 0 0 0; z-index: 39; background: var(--bg-sand);
+      background-image: var(--sand-grain);
+      padding: 16px 20px 28px; display: flex; flex-direction: column; justify-content: space-between;
+      transform: translateY(-104%); opacity: 0; pointer-events: none; overflow-y: auto;
+      transition: transform .34s var(--ease), opacity .22s ease;
+    }
+    .mobile-menu.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
+    .mobile-nav-links { display: flex; flex-direction: column; }
+    .mobile-nav-links a {
+      position: relative; font-family: var(--font-serif); font-size: 24px; font-weight: 600; color: var(--wine);
+      padding: 11px 0; border-bottom: 1px solid var(--line);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .mobile-nav-links a::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; border-radius: 3px;
+      background: var(--crimson); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease);
+    }
+    .mobile-nav-links a.active { color: var(--crimson); }
+    .mobile-nav-links a.active::after { transform: scaleX(1); }
+    .mobile-nav-links a span { font-family: var(--font-sans); font-size: 11px; font-weight: 800; color: var(--crimson); letter-spacing: .08em; }
+
+    /* ================= REVEAL & MOTION ================= */
+    html.js .rv { opacity: 0; transform: translateY(24px); filter: blur(4px);
+      transition: opacity .65s var(--ease), transform .65s var(--ease), filter .65s var(--ease); transition-delay: var(--d, 0s); will-change: opacity, transform; }
+    html.js .rv[data-anim="left"] { transform: translateX(-28px); }
+    html.js .rv[data-anim="right"] { transform: translateX(28px); }
+    html.js .rv[data-anim="zoom"] { transform: scale(.93); }
+    html.js .rv.is-visible { opacity: 1; transform: none; filter: none; }
+
+    html.js .split-words .w { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .14em; margin-bottom: -.14em; }
+    html.js .split-words .w > span { display: inline-block; transform: translateY(115%); transition: transform .75s var(--ease); transition-delay: calc(var(--i) * 45ms); }
+    html.js .split-words.is-visible .w > span { transform: none; }
+
+    @keyframes pulseRing { 0% { box-shadow: 0 0 0 0 rgba(224, 36, 88, .45); } 70%,100% { box-shadow: 0 0 0 14px rgba(224, 36, 88, 0); } }
+    @keyframes pulseRingW { 0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, .5); } 70%,100% { box-shadow: 0 0 0 14px rgba(255, 255, 255, 0); } }
+    @keyframes shimmer { 0% { transform: translateX(-120%) skewX(-20deg); } 55%,100% { transform: translateX(260%) skewX(-20deg); } }
+    @keyframes orb { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(20px,-24px) scale(1.1); } }
+    @keyframes dash { to { stroke-dashoffset: -28; } }
+    @keyframes dotBlink { 0%,100% { opacity: .35; transform: scale(.88); } 50% { opacity: 1; transform: scale(1.1); } }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+
+    /* ================= BUTTONS & BANDS (AREIA vs VINHO) ================= */
+    .btn-primary, .btn-secondary {
+      position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      font-weight: 700; font-size: 14px; padding: 13px 20px; min-height: 48px; border-radius: 999px; width: 100%;
+      transition: transform .2s ease, filter .2s ease, background .2s ease;
+    }
+    .btn-primary { background: linear-gradient(135deg, var(--crimson), var(--crimson-vivid)); color: #fff; box-shadow: 0 10px 24px rgba(196, 30, 74, .3); }
+    .btn-primary::after { content: ""; position: absolute; top: 0; bottom: 0; width: 38%; left: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); animation: shimmer 3.8s ease-in-out infinite; }
+    .btn-primary:hover, .btn-secondary:hover { transform: translateY(-2px); }
+    .btn-secondary { background: var(--surface); color: var(--wine); border: 1px solid var(--line); }
+
+    .band { position: relative; margin-top: -26px; border-radius: 28px 28px 0 0; padding: 48px 0 58px; }
+    /* Efeito de areia bege claro com textura sutil */
+    .band.sand {
+      background-color: var(--bg-sand);
+      background-image:
+        var(--sand-grain),
+        radial-gradient(circle at 12% 10%, rgba(255, 255, 255, 0.55), transparent 46%),
+        radial-gradient(circle at 88% 72%, rgba(215, 190, 165, 0.35), transparent 52%),
+        linear-gradient(180deg, #F6EFE7 0%, #EFE5D9 100%);
+      color: var(--ink);
+    }
+    .band.wine { background: var(--grad-wine); color: #fff; overflow: hidden; }
+    .band.wine::before, .band.wine::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+    .band.wine::before { width: 300px; height: 300px; top: -90px; right: -100px; background: radial-gradient(circle, rgba(255,185,204,.26), transparent 70%); animation: orb 11s ease-in-out infinite; }
+    .band.wine::after { width: 240px; height: 240px; bottom: -80px; left: -90px; background: radial-gradient(circle, rgba(255,120,160,.2), transparent 70%); animation: orb 14s ease-in-out infinite reverse; }
+    .band > .container { position: relative; z-index: 1; }
+
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--crimson); margin-bottom: 8px; }
+    .eyebrow::before { content: ""; width: 20px; height: 2px; background: currentColor; border-radius: 2px; }
+    .wine .eyebrow, .hero .eyebrow { color: #FFD1DD; }
+    .section-title { font-family: var(--font-serif); font-size: clamp(29px, 7.6vw, 44px); font-weight: 600; line-height: 1.05; letter-spacing: -.02em; color: var(--wine); margin-bottom: 10px; }
+    .wine .section-title { color: #fff; }
+    .section-title em { font-style: italic; color: var(--crimson); }
+    .wine .section-title em { color: #FFD0DC; }
+    .section-lead { font-size: 14.5px; color: var(--muted); max-width: 660px; margin-bottom: 22px; }
+    .wine .section-lead { color: #FCEAEF; }
+
+    /* ================= HERO (Desktop: 2 col com site inclinado; Mobile: empilhado com prévia na base) ================= */
+    .hero { position: relative; background: var(--grad-wine); color: #fff; padding: 20px 0 0; overflow: hidden; }
+    .hero::before, .hero::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+    .hero::before { width: 380px; height: 380px; top: -120px; right: -120px; background: radial-gradient(circle, rgba(255,185,204,.32), transparent 70%); animation: orb 10s ease-in-out infinite; }
+    .hero::after { width: 280px; height: 280px; bottom: -60px; left: -100px; background: radial-gradient(circle, rgba(255,110,150,.24), transparent 70%); animation: orb 13s ease-in-out infinite reverse; }
+
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr; gap: 22px; align-items: end; }
+    .hero-copy { padding-bottom: 4px; }
+    .hero-attribution { display: none; flex-wrap: wrap; align-items: center; gap: 8px; background: rgba(255,255,255,.95); color: var(--wine); padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 700; margin-bottom: 14px; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+    .hero-attribution img { height: 17px; width: auto; }
+    .hero-attribution span { color: var(--muted); font-weight: 600; }
+    .hero .eyebrow { display: none; }
+    .hero h1 { font-family: var(--font-serif); font-size: clamp(33px, 8.8vw, 56px); font-weight: 600; line-height: 1.03; letter-spacing: -.02em; margin-bottom: 12px; }
+    .hero h1 em { font-style: italic; color: #FFD0DC; font-weight: 500; }
+    .hero-subtitle { font-size: 14px; color: #FCEAEF; max-width: 550px; margin-bottom: 18px; }
+    .hero-cta { display: flex; flex-direction: column; gap: 10px; }
+    .hero .btn-primary { background: #fff; color: var(--wine); box-shadow: 0 12px 26px rgba(0,0,0,.24); }
+    .hero .btn-primary::after { background: linear-gradient(90deg, transparent, rgba(196,30,74,.16), transparent); }
+    .hero .btn-secondary { background: rgba(255,255,255,.11); color: #fff; border-color: rgba(255,255,255,.36); }
+
+    /* Prévia única do site apoiada na base do hero */
+    .hero-ambient-preview {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      padding-top: 4px;
+    }
+    .ambient-glow {
+      position: absolute;
+      width: 280px; height: 220px;
+      bottom: 0;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 195, 212, 0.34) 0%, rgba(224, 36, 88, 0.14) 52%, transparent 74%);
+      filter: blur(14px);
+      pointer-events: none;
+    }
+    .glass-site-ghost {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      border-radius: 20px 20px 0 0;
+      overflow: hidden;
+      cursor: default;
+      background: #FFF9F7;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-bottom: none;
+      box-shadow: 0 22px 48px rgba(24, 3, 10, 0.42);
+      z-index: 2;
+    }
+    .glass-site-ghost img {
+      width: 100%;
+      height: 215px;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+
+    /* ================= 01 DIAGNÓSTICO ================= */
+    .ig-profile-card {
+      display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+      padding: 13px 15px; margin-bottom: 12px; box-shadow: var(--shadow-soft);
+    }
+    .ig-avatar-ring {
+      width: 56px; height: 56px; border-radius: 50%; padding: 2.5px; flex-shrink: 0;
+      background: linear-gradient(135deg, #F58529, #DD2A7B 55%, #8134AF);
+      box-shadow: 0 6px 16px rgba(196, 30, 74, .20);
+    }
+    .ig-avatar-ring img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 2px solid #fff; }
+    .ig-profile-meta { flex: 1; min-width: 190px; }
+    .ig-handle-row { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .ig-handle-row strong { font-size: 14.5px; font-weight: 800; color: var(--wine); letter-spacing: -.01em; }
+    .ig-verified-pill {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: #F4E2E7; color: var(--crimson); border-radius: 999px;
+      padding: 2px 8px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em;
+    }
+    .ig-profile-meta p { font-size: 12px; color: var(--muted); line-height: 1.38; margin-top: 2px; }
+    .ig-profile-stats { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .ig-stat-chip {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: var(--surface-warm); border: 1px solid var(--line); border-radius: 999px;
+      padding: 5px 10px; font-size: 11px; font-weight: 700; color: var(--wine);
+    }
+    .ig-stat-chip svg { width: 13px; height: 13px; color: var(--crimson); }
+
+    .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+    .kpi-card {
+      position: relative; overflow: hidden; display: flex; flex-direction: column;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+      padding: 15px 13px 13px; box-shadow: var(--shadow-soft);
+      transition: transform .28s var(--ease), box-shadow .28s var(--ease), border-color .28s var(--ease);
+    }
+    .kpi-card::after {
+      content: ""; position: absolute; top: -36px; right: -36px; width: 108px; height: 108px;
+      border-radius: 50%; background: radial-gradient(circle, rgba(217, 30, 77, .10), transparent 70%);
+      pointer-events: none;
+    }
+    .kpi-card:hover { transform: translateY(-2px); border-color: rgba(196, 30, 74, .28); box-shadow: 0 16px 32px rgba(74, 8, 28, .12); }
+    .kpi-card.wide { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr; gap: 10px 13px; align-items: center; }
+    .kpi-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 9px; }
+    .kpi-ico { width: 40px; height: 40px; border-radius: 13px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, var(--crimson), var(--crimson-vivid)); box-shadow: 0 8px 18px rgba(196, 30, 74, .24); flex-shrink: 0; }
+    .kpi-tag { font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--crimson); background: var(--rose-tint); padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+    .kpi-num { display: flex; align-items: baseline; gap: 4px; font-family: var(--font-serif); font-size: clamp(32px, 9.5vw, 46px); font-weight: 700; line-height: .95; color: var(--wine); }
+    .kpi-num em { font-style: normal; font-size: .43em; color: var(--crimson); }
+    .kpi-label { display: block; font-size: 12.5px; font-weight: 800; color: var(--wine); margin-top: 3px; }
+    .kpi-sub { display: block; font-size: 11px; color: var(--muted); line-height: 1.32; margin-top: 2px; }
+    .kpi-foot { margin-top: auto; padding-top: 11px; }
+    .kpi-meter { height: 5px; border-radius: 999px; background: #F4E2E7; overflow: hidden; margin-bottom: 6px; }
+    .kpi-meter i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--wine-mid), var(--crimson-vivid)); transform: scaleX(0); transform-origin: left; transition: transform 1s var(--ease) .25s; }
+    .kpi-card.is-visible .kpi-meter i { transform: scaleX(1); }
+    .kpi-foot-note { display: inline-flex; align-items: center; gap: 4px; font-size: 10.5px; font-weight: 700; color: var(--crimson-dark); }
+    .kpi-foot-note svg { width: 12px; height: 12px; flex-shrink: 0; }
+    .week-dots { grid-column: 1 / -1; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding-top: 4px; border-top: 1px dashed var(--line); }
+    .week-dots span { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--rose-tint); color: var(--crimson-dark); font-size: 10.5px; font-weight: 800; animation: dotBlink 2.4s ease-in-out infinite; }
+    .week-dots span:nth-child(2) { animation-delay: .5s; } .week-dots span:nth-child(3) { animation-delay: 1s; }
+    .week-dots small { margin-left: auto; font-size: 10.5px; font-weight: 700; color: var(--muted); }
+
+    /* Texto de diagnóstico em leitura corrida: sem caixa ou card */
+    .diagnostic-copy { display: grid; gap: 12px; max-width: 850px; margin: 0 0 22px; }
+    .diagnostic-copy p { font-size: 14px; color: var(--muted); line-height: 1.62; }
+
+    /* Exemplos visuais de CTA nos Stories */
+    .cta-examples {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: start;
+      gap: 10px;
+      max-width: 900px;
+      margin: -8px 0 24px;
+    }
+    .cta-example {
+      display: block;
+      width: 100%;
+      min-width: 0;
+      overflow: hidden;
+      padding: 5px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: var(--surface);
+      box-shadow: var(--shadow-soft);
+      cursor: zoom-in;
+      transition: transform .25s var(--ease), box-shadow .25s var(--ease);
+    }
+    .cta-example:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 30px rgba(74, 8, 28, .14);
+    }
+    .cta-example img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    .marker-highlight {
+      color: var(--wine); font-weight: 800; padding: 0 .16em .04em;
+      border-radius: .12em;
+      background: linear-gradient(transparent 43%, rgba(255, 213, 102, .82) 43%, rgba(255, 213, 102, .82) 91%, transparent 91%);
+      -webkit-box-decoration-break: clone; box-decoration-break: clone;
+    }
+
+    /* Seção 02 posicionada dentro do diagnóstico, com cards adaptáveis */
+    .embedded-evolve {
+      position: relative; isolation: isolate; overflow: hidden;
+      margin: 24px 0 28px; padding: 22px 16px 18px;
+      border-radius: 24px; color: #fff; background: var(--grad-wine);
+      box-shadow: var(--shadow-strong);
+    }
+    .embedded-evolve::after {
+      content: ""; position: absolute; z-index: -1; width: 250px; height: 250px;
+      top: -125px; right: -90px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 190, 208, .22), transparent 70%);
+      pointer-events: none;
+    }
+    .embedded-evolve .eyebrow { color: #FFD1DD; }
+    .embedded-evolve .section-title { color: #fff; font-size: clamp(27px, 7vw, 40px); }
+    .embedded-evolve .section-title em { color: #FFD0DC; }
+    .embedded-evolve .section-lead { color: #FCEAEF; margin-bottom: 18px; }
+    .embedded-evolve .evolve-list { grid-template-columns: 1fr; }
+    .embedded-evolve .evolve-card { min-width: 0; }
+    .embedded-evolve .evolve-card h3 { color: #fff; }
+    .embedded-evolve .evolve-card p { color: #FCEAEF; }
+
+    .missing-panel { background: linear-gradient(145deg, #7C1438, #C41E4A); color: #fff; border-radius: 22px; padding: 18px 15px; box-shadow: var(--shadow-strong); margin-bottom: 14px; }
+    .missing-head { display: flex; align-items: flex-start; gap: 11px; margin-bottom: 12px; }
+    .missing-ico { width: 36px; height: 36px; border-radius: 11px; background: #fff; color: var(--crimson); display: grid; place-items: center; flex-shrink: 0; }
+    .missing-head h3 { font-family: var(--font-serif); font-size: 24px; font-weight: 700; line-height: 1.08; }
+    .missing-head p { font-size: 12.5px; color: #FFE4EB; margin-top: 2px; }
+    .missing-grid { display: grid; gap: 9px; }
+    .missing-item { display: flex; align-items: center; gap: 12px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); border-radius: 16px; padding: 12px; }
+    .missing-metric { min-width: 82px; text-align: center; background: #fff; color: var(--crimson); border-radius: 12px; padding: 7px 6px 8px; flex-shrink: 0; }
+    .missing-metric b { display: block; font-family: var(--font-serif); font-size: 34px; line-height: 1; }
+    .missing-metric.soft b { font-family: var(--font-sans); font-size: 10.5px; line-height: 1.2; text-transform: uppercase; letter-spacing: .04em; padding: 5px 0 4px; }
+    .missing-metric span { display: block; font-size: 9.5px; font-weight: 700; color: var(--muted); }
+    .missing-copy strong { display: block; font-size: 13.5px; margin-bottom: 2px; }
+    .missing-copy p { font-size: 12px; color: #FFE4EB; line-height: 1.42; }
+
+    /* Desempenho recente no perfil */
+    .perf-panel {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 22px;
+      padding: 17px 15px; box-shadow: var(--shadow-soft); margin-bottom: 14px;
+    }
+    .perf-head { display: flex; flex-direction: column; gap: 6px; margin-bottom: 13px; }
+    .col-badge { display: inline-flex; align-items: center; gap: 6px; width: fit-content; font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; padding: 5px 11px; border-radius: 999px; background: #F4E2E7; color: var(--wine); margin-bottom: 4px; }
+    .perf-head h3 { font-family: var(--font-serif); font-size: 24px; line-height: 1.1; color: var(--wine); }
+    .perf-lead {
+      font-size: 12.8px; line-height: 1.5; color: var(--ink);
+      background: var(--surface-warm); border-left: 3px solid var(--crimson);
+      border-radius: 0 12px 12px 0; padding: 9px 12px;
+    }
+    .perf-list { display: grid; gap: 8px; }
+    .perf-row {
+      background: var(--surface-warm); border: 1px solid var(--line); border-radius: 15px;
+      padding: 10px 12px; display: grid; gap: 7px;
+    }
+    .perf-row-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .perf-title { font-size: 13px; font-weight: 800; color: var(--wine); }
+    .perf-date { font-size: 10.5px; font-weight: 700; color: var(--crimson); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; }
+    .perf-bar-wrap { height: 7px; border-radius: 999px; background: #F2DFE4; overflow: hidden; }
+    .perf-bar { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--wine-mid), var(--crimson-vivid)); transform: scaleX(0); transform-origin: left; transition: transform .95s var(--ease) .15s; }
+    .perf-panel.is-visible .perf-bar { transform: scaleX(1); }
+    .perf-metrics { display: flex; flex-wrap: wrap; gap: 6px; }
+    .perf-pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: #fff; border: 1px solid var(--line); border-radius: 999px;
+      padding: 4px 9px; font-size: 11px; color: var(--muted);
+    }
+    .perf-pill svg { width: 13px; height: 13px; color: var(--crimson); flex-shrink: 0; }
+    .perf-pill strong { color: var(--wine); font-weight: 800; }
+
+    /* Depoimentos verificados (Carrossel + Matriz de marca) */
+    .strength-box { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 17px 15px; box-shadow: var(--shadow-soft); }
+    .testi-header { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+    .testi-title-row { display: flex; align-items: center; gap: 10px; }
+    .testi-title-row h3 { font-family: var(--font-serif); font-size: clamp(23px, 6.2vw, 30px); font-weight: 700; line-height: 1.05; color: var(--wine); }
+    .testi-rule { flex: 1; height: 1.5px; background: linear-gradient(90deg, var(--crimson), transparent); min-width: 28px; }
+    .testi-sub { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+
+    .testi-card {
+      position: relative; background: linear-gradient(155deg, #FCECEF, #F8DCE3);
+      border: 1px solid #EFC5D0; border-radius: 22px; padding: 18px 16px 15px;
+      margin-bottom: 14px; overflow: hidden;
+    }
+    .testi-qmark { font-family: var(--font-serif); font-size: 56px; font-weight: 700; line-height: .65; color: var(--crimson); user-select: none; margin-bottom: 6px; }
+    .testi-viewport { overflow: hidden; }
+    .testi-track { display: flex; transition: transform .48s var(--ease); will-change: transform; }
+    .testi-slide { flex: 0 0 100%; min-width: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+    .testi-quote { font-family: var(--font-serif); font-size: clamp(20px, 5.4vw, 25px); font-weight: 600; line-height: 1.24; color: var(--wine); }
+    .testi-author { display: flex; align-items: center; gap: 11px; }
+    .testi-avatar {
+      width: 52px; height: 52px; border-radius: 50%; object-fit: cover;
+      border: 2.5px solid #fff; box-shadow: 0 6px 16px rgba(74, 8, 28, .18); flex-shrink: 0;
+    }
+    .testi-author-info strong { display: block; font-size: 14px; font-weight: 800; color: var(--wine); }
+    .testi-stars { display: flex; align-items: center; gap: 3px; margin-top: 3px; }
+    .testi-stars svg { width: 14px; height: 14px; color: #F5B301; fill: #F5B301; }
+    .testi-verified-tag {
+      margin-left: 6px; font-size: 10px; font-weight: 800; color: var(--crimson-dark);
+      background: rgba(255,255,255,.78); padding: 2px 7px; border-radius: 999px;
+    }
+    .testi-controls {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-top: 13px; padding-top: 11px; border-top: 1px solid rgba(196, 30, 74, .16);
+    }
+    .testi-caption { font-size: 10.8px; color: var(--crimson-dark); line-height: 1.35; }
+    .testi-nav { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .testi-dots { display: flex; align-items: center; gap: 6px; }
+    .testi-dot {
+      width: 9px; height: 9px; border-radius: 999px; border: 0; cursor: pointer;
+      background: rgba(196, 30, 74, .26); transition: width .25s ease, background .25s ease;
+    }
+    .testi-dot.active { width: 22px; background: var(--crimson); }
+    .testi-btn {
+      width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(196, 30, 74, .28);
+      background: #fff; color: var(--wine); font-size: 16px; font-weight: 700; cursor: pointer;
+      display: grid; place-items: center; transition: background .2s ease, color .2s ease;
+    }
+    .testi-btn:hover { background: var(--crimson); color: #fff; border-color: var(--crimson); }
+
+    .matrix-head { font-size: 12.5px; font-weight: 800; color: var(--wine); margin-bottom: 8px; }
+    .brand-matrix { display: grid; gap: 6px; margin-bottom: 12px; }
+    .matrix-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: var(--surface-warm); border: 1px solid var(--line); border-radius: 13px;
+      padding: 8px 11px; font-size: 12px;
+    }
+    .matrix-perc { color: var(--ink); font-weight: 600; }
+    .matrix-imp {
+      font-size: 11px; font-weight: 800; color: var(--crimson-dark);
+      background: #fff; border: 1px solid var(--line); border-radius: 999px;
+      padding: 3px 9px; white-space: nowrap; flex-shrink: 0;
+    }
+    .insight-note {
+      background: linear-gradient(145deg, #4F0920, #881238); color: #fff;
+      border-radius: 16px; padding: 13px 14px; font-size: 12.5px; line-height: 1.5;
+    }
+    .insight-note strong { color: #FFD1DC; }
+
+    /* ================= 02 EVOLUIR ================= */
+    .evolve-list { display: grid; gap: 12px; }
+    .evolve-card { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: start; background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.22); border-radius: 20px; padding: 16px 14px; backdrop-filter: blur(8px); }
+    .evolve-ico { grid-row: 1 / 3; width: 48px; height: 48px; border-radius: 15px; background: #fff; color: var(--crimson); display: grid; place-items: center; animation: bob 3.8s ease-in-out infinite; }
+    .evolve-num { position: absolute; top: 8px; right: 14px; font-family: var(--font-serif); font-size: 40px; font-weight: 700; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.35); }
+    .evolve-card h3 { font-family: var(--font-serif); font-size: 24px; font-weight: 700; line-height: 1.05; }
+    .evolve-card p { font-size: 13px; color: #FCEAEF; line-height: 1.48; }
+
+    /* ================= 03 PRÉVIA + ANTES E DEPOIS (Cabelo, Sobrancelha, Unhas) ================= */
+    .preview-wrap { display: grid; gap: 22px; margin-bottom: 34px; }
+    .site-frame { max-width: 360px; margin: 0 auto; width: 100%; background: #fff; border-radius: 24px; box-shadow: var(--shadow-strong); border: 1px solid var(--line); overflow: hidden; }
+    .site-bar { display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: var(--bg-sand-deep); border-bottom: 1px solid var(--line); }
+    .site-bar i { width: 8px; height: 8px; border-radius: 50%; background: #E8B8C4; }
+    .site-bar i:nth-child(2) { background: #F0CFA9; } .site-bar i:nth-child(3) { background: #B9DDC4; }
+    .site-bar span { margin-left: 6px; flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; font-size: 10.5px; color: var(--muted); }
+    .site-view { position: relative; height: 370px; overflow: hidden; cursor: zoom-in; background: #FFF4F2; }
+    .site-view img { width: 100%; height: auto; animation: siteScroll var(--dur, 24s) ease-in-out infinite alternate; animation-play-state: paused; will-change: transform; }
+    .site-view.go img { animation-play-state: running; }
+    .site-view:hover img { animation-play-state: paused; }
+    @keyframes siteScroll { 0%, 6% { transform: translateY(0); } 94%, 100% { transform: translateY(calc(var(--dist, 0px) * -1)); } }
+    .site-chip { position: absolute; z-index: 2; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 5px; background: rgba(74,12,34,.9); color: #fff; font-size: 11px; font-weight: 700; padding: 5px 10px; border-radius: 999px; pointer-events: none; }
+
+    .site-text h3 { font-family: var(--font-serif); font-size: 27px; font-weight: 700; color: var(--wine); line-height: 1.08; margin-bottom: 8px; }
+    .site-text p { font-size: 13.5px; color: var(--muted); margin-bottom: 12px; }
+    .tick-list { list-style: none; display: grid; gap: 7px; margin-bottom: 14px; }
+    .tick-list li { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; color: var(--ink); }
+    .tick-list li svg { color: #fff; background: var(--crimson); border-radius: 50%; padding: 3px; width: 20px; height: 20px; margin-top: 1px; stroke-width: 2.6; }
+
+    /* Mini Preview Google Search (gatilho de autoridade) */
+    .google-snippet { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; box-shadow: var(--shadow-soft); }
+    .google-url { display: flex; align-items: center; gap: 6px; font-size: 11px; color: #3c4043; margin-bottom: 3px; }
+    .google-url i { width: 14px; height: 14px; border-radius: 50%; background: var(--crimson); color: #fff; font-style: normal; font-size: 9px; font-weight: 800; display: grid; place-items: center; }
+    .google-title { font-size: 14px; font-weight: 700; color: #1a0dab; margin-bottom: 2px; }
+    .google-desc { font-size: 11.5px; color: #4d5156; line-height: 1.4; }
+
+    /* Mecanismo Interativo Antes e Depois (integrado na Seção 04 Vinho) */
+    .ba-showcase {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 24px;
+      padding: 20px 14px 20px;
+      margin: 18px 0;
+    }
+    .ba-showcase-head { text-align: center; max-width: 620px; margin: 0 auto 14px; }
+    .ba-step-badge {
+      display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+      background: rgba(255,255,255,.16); color: #FFD1DD; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px;
+    }
+    .ba-showcase-head h3 { font-family: var(--font-serif); font-size: clamp(25px, 6vw, 33px); font-weight: 700; color: #FFFFFF; line-height: 1.08; margin-bottom: 5px; }
+    .ba-showcase-head p { font-size: 13px; color: #FCEAEF; }
+
+    .ba-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      max-width: 420px;
+      margin: 0 auto 16px;
+      background: rgba(0, 0, 0, 0.25);
+      padding: 5px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .ba-tab {
+      min-height: 38px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #FCEAEF;
+      transition: background .2s ease, color .2s ease, box-shadow .2s ease;
+    }
+    .ba-tab.active {
+      background: #FFFFFF;
+      color: var(--wine);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+    }
+
+    .ba {
+      position: relative;
+      width: 100%;
+      max-width: 450px;
+      margin: 0 auto;
+      aspect-ratio: 508 / 493;
+      border-radius: 20px;
+      overflow: hidden;
+      --pos: 50%;
+      touch-action: pan-y;
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: ew-resize;
+      box-shadow: 0 22px 46px rgba(24, 3, 10, 0.45);
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      background: #2a0813;
+      outline: none;
+    }
+    .ba-layer { position: absolute; inset: 0; overflow: hidden; }
+    .ba-layer img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; -webkit-user-drag: none; }
+    .ba-before { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+    .ba-tag { position: absolute; top: 12px; z-index: 3; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; pointer-events: none; }
+    .ba-tag.b { left: 12px; background: rgba(42, 16, 26, 0.85); color: #fff; }
+    .ba-tag.a { right: 12px; background: rgba(255, 255, 255, 0.94); color: var(--wine); }
+    .ba-handle { position: absolute; z-index: 4; top: 0; bottom: 0; left: var(--pos); width: 3px; margin-left: -1.5px; background: #FFFFFF; box-shadow: 0 0 14px rgba(0,0,0,.45); pointer-events: none; }
+    .ba-knob { position: absolute; top: 50%; left: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; background: #FFFFFF; color: var(--crimson); display: grid; place-items: center; box-shadow: 0 8px 22px rgba(0,0,0,.35); animation: pulseRingW 2.2s infinite; }
+    .ba-knob svg { width: 22px; height: 22px; stroke-width: 2.4; }
+    .ba-hint { position: absolute; z-index: 3; left: 50%; bottom: 12px; transform: translateX(-50%); background: rgba(74, 12, 34, 0.92); color: #FFFFFF; font-size: 11px; font-weight: 700; padding: 5px 12px; border-radius: 999px; pointer-events: none; transition: opacity .35s ease; white-space: nowrap; }
+    .ba.touched .ba-hint { opacity: 0; }
+    .ba-caption-live { text-align: center; font-size: 12px; color: #FFD1DD; margin-top: 10px; font-weight: 600; }
+    .ba-legal-note { text-align: center; font-size: 11px; color: #F5C7D4; margin-top: 4px; opacity: .9; }
+
+    /* Feed Mockups */
+    .loose-grid { display: grid; gap: 24px; }
+    .loose-card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 12px; box-shadow: var(--shadow-soft); cursor: zoom-in; }
+    .loose-label { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 11.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--crimson); margin-bottom: 8px; }
+    .loose-label small { font-size: 11px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--muted); display: inline-flex; align-items: center; gap: 4px; }
+    .loose-card img { width: 100%; height: auto; border-radius: 12px; }
+
+    /* Bônus logo abaixo de Carrossel & Posts (dentro da Seção 03 Bege Areia) */
+    .bonus-inline-card {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1.5px solid rgba(196, 30, 74, 0.26);
+      border-radius: 24px;
+      padding: 20px 15px;
+      box-shadow: var(--shadow-soft);
+      scroll-margin-top: 78px;
+    }
+    .bonus-pill { display: inline-flex; align-items: center; gap: 7px; background: linear-gradient(135deg, var(--crimson), var(--crimson-vivid)); color: #fff; font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; margin-bottom: 10px; }
+    .bonus-inline-card h3 { font-family: var(--font-serif); font-size: clamp(26px, 6vw, 36px); font-weight: 700; color: var(--wine); line-height: 1.06; margin-bottom: 8px; }
+    .bonus-inline-card > p { font-size: 14px; color: var(--muted); max-width: 700px; margin-bottom: 16px; }
+    .bonus-counts { display: grid; gap: 9px; margin-bottom: 16px; }
+    .bonus-count { display: flex; align-items: center; gap: 13px; background: var(--surface-warm); border: 1px solid var(--line); border-radius: 16px; padding: 11px 14px; }
+    .bonus-count strong { font-family: var(--font-serif); font-size: 38px; font-weight: 700; line-height: 1; color: var(--crimson); min-width: 32px; text-align: center; }
+    .bonus-count b { display: block; font-size: 13px; color: var(--wine); }
+    .bonus-count span { display: block; font-size: 11.5px; color: var(--muted); }
+    .bonus-media { cursor: zoom-in; margin: 4px 0 14px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #F7E8E5; padding: 8px; }
+    .bonus-media img { width: 100%; height: auto; border-radius: 11px; }
+    .bonus-steps { list-style: none; display: grid; gap: 8px; margin-bottom: 12px; }
+    .bonus-steps li { display: flex; align-items: flex-start; gap: 10px; font-size: 12.8px; color: var(--ink); background: var(--surface-warm); border: 1px solid var(--line); border-radius: 13px; padding: 10px 12px; }
+    .bonus-steps li b { width: 24px; height: 24px; border-radius: 50%; background: var(--wine); color: #fff; font-size: 11px; display: grid; place-items: center; flex-shrink: 0; }
+    .prompt-box { background: var(--wine); color: #FFF5F7; border-radius: 16px; padding: 13px; }
+    .prompt-box-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+    .prompt-box-head span { display: inline-flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #FFD1DD; }
+    .btn-copy-prompt { background: rgba(255,255,255,.18); color: #fff; font-size: 11px; font-weight: 700; padding: 5px 10px; border-radius: 999px; }
+    .prompt-box p { font-size: 12px; line-height: 1.5; color: #FCEAEF; }
+
+    /* ================= 04 TECNOLOGIA · VISIBILIDADE · CONVERSÃO (vinho) ================= */
+    .tech-steps-bar {
+      display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 16px;
+    }
+    .tech-step-chip {
+      display: flex; align-items: center; gap: 11px;
+      background: rgba(255, 255, 255, .10); border: 1px solid rgba(255, 255, 255, .22);
+      border-radius: 16px; padding: 11px 13px; backdrop-filter: blur(8px);
+    }
+    .tech-step-num {
+      width: 30px; height: 30px; border-radius: 10px; flex-shrink: 0;
+      background: #FFFFFF; color: var(--crimson); font-weight: 800; font-size: 13px;
+      display: grid; place-items: center;
+    }
+    /* Mantém o ícone legível dentro do quadrado branco em contraste com o fundo vinho. */
+    .tech-step-chip .tech-step-num { color: var(--crimson); }
+    .tech-step-chip .tech-step-num svg { width: 17px; height: 17px; color: var(--crimson); display: block; }
+    .tech-step-chip strong { display: block; font-size: 13px; color: #FFFFFF; line-height: 1.15; }
+    .tech-step-chip > div > span { display: block; font-size: 11.5px; color: #FFE3EC; margin-top: 2px; }
+
+    .seo-geo-grid { display: grid; gap: 14px; margin-bottom: 14px; }
+    .tech-pillar {
+      display: flex; flex-direction: column;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 22px;
+      padding: 18px 16px;
+      backdrop-filter: blur(8px);
+    }
+    .tech-pillar-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .tech-step-tag {
+      font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+      background: #FFFFFF; color: var(--wine); padding: 5px 11px; border-radius: 999px;
+    }
+    .tech-pillar .ico { width: 40px; height: 40px; border-radius: 12px; background: rgba(255,255,255,.15); color: #FFD0DC; display: grid; place-items: center; flex-shrink: 0; }
+    .tech-pillar h3 { font-family: var(--font-serif); font-size: 25px; font-weight: 600; line-height: 1.08; color: #FFFFFF; margin-bottom: 6px; }
+    .tech-pillar p { font-size: 13px; color: #FCEAEF; line-height: 1.48; margin-bottom: 12px; }
+
+    /* Card Interativo em PDF (Campanhas c/ CTA no WhatsApp) */
+    .pdf-card-panel {
+      background: linear-gradient(155deg, #FFF7F4, #FBECEF);
+      color: var(--ink);
+      border: 1px solid rgba(255, 255, 255, .45);
+      border-radius: 24px;
+      padding: 18px 15px;
+      margin: 0 0 16px;
+      box-shadow: 0 18px 40px rgba(24, 3, 11, .26);
+    }
+    .pdf-head-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+      background: var(--crimson); color: #fff; padding: 5px 11px; border-radius: 999px; margin-bottom: 9px;
+    }
+    .pdf-head-badge svg { width: 13px; height: 13px; }
+    .pdf-card-panel h3 {
+      font-family: var(--font-serif); font-size: clamp(24px, 6vw, 31px); font-weight: 700;
+      line-height: 1.06; color: var(--wine); margin-bottom: 7px;
+    }
+    .pdf-lead { font-size: 13.5px; color: var(--ink); line-height: 1.5; margin-bottom: 10px; }
+    .pdf-highlight-line {
+      background: #FFFFFF; border: 1px solid var(--line); border-left: 3.5px solid var(--crimson);
+      border-radius: 0 13px 13px 0; padding: 9px 12px; font-size: 12.5px; font-weight: 700;
+      color: var(--wine); line-height: 1.42; margin-bottom: 14px;
+    }
+
+    .pdf-flow { display: grid; gap: 14px; align-items: center; }
+    .pdf-visual-card {
+      position: relative; background: #fff; border: 1px solid var(--line);
+      border-radius: 18px; overflow: hidden; cursor: zoom-in;
+      box-shadow: 0 12px 26px rgba(74, 8, 28, .12);
+      transition: transform .25s var(--ease), box-shadow .25s var(--ease);
+    }
+    .pdf-visual-card:hover { transform: translateY(-2px); box-shadow: 0 16px 32px rgba(74, 8, 28, .18); }
+    .pdf-visual-card img { display: block; width: 100%; height: auto; }
+    .pdf-visual-cap {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 12px; background: var(--surface-warm); border-top: 1px solid var(--line);
+      font-size: 11px; font-weight: 700; color: var(--wine);
+    }
+    .pdf-visual-cap span { display: inline-flex; align-items: center; gap: 5px; color: var(--crimson); }
+    .pdf-visual-cap svg { width: 13px; height: 13px; }
+
+    .pdf-campaigns-box { display: grid; gap: 8px; }
+    .pdf-campaigns-title { font-size: 12px; font-weight: 800; color: var(--wine); text-transform: uppercase; letter-spacing: .06em; }
+    .pdf-cta-list { display: grid; gap: 7px; }
+    .pdf-cta-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: #fff; border: 1.5px solid var(--line); border-radius: 15px;
+      padding: 10px 12px; transition: border-color .2s ease, transform .2s ease;
+    }
+    .pdf-cta-item.featured { border-color: var(--crimson); background: linear-gradient(135deg, #fff, #FFF2F5); }
+    .pdf-cta-info strong { display: block; font-size: 13px; color: var(--wine); }
+    .pdf-cta-pill {
+      flex-shrink: 0; font-size: 11px; font-weight: 800; padding: 6px 11px; border-radius: 999px;
+      background: var(--crimson); color: #fff; white-space: nowrap;
+    }
+    .pdf-cta-item:not(.featured) .pdf-cta-pill { background: var(--rose-tint); color: var(--crimson-dark); }
+    .pdf-closing-note {
+      font-size: 12.2px; font-weight: 700; color: var(--crimson-dark);
+      margin-top: 4px; padding-top: 8px; border-top: 1px dashed rgba(116, 21, 56, .2);
+    }
+
+    /* Exemplo de presença nas buscas locais do Google */
+    .google-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 9px; }
+    .google-tab {
+      border: 1px solid rgba(255,255,255,.26); background: rgba(255,255,255,.10);
+      color: #FFE4EB; border-radius: 999px; padding: 7px 10px; font-size: 11.5px; font-weight: 700;
+      cursor: pointer; transition: background .2s ease, color .2s ease;
+    }
+    .google-tab.active { background: #FFFFFF; color: var(--wine); border-color: #FFFFFF; }
+    .google-proof-caption {
+      font-size: 11.5px; color: #FFE3EC; background: rgba(0, 0, 0, .24);
+      padding: 8px 11px; border-top: 1px solid rgba(255,255,255,.10); line-height: 1.38;
+    }
+
+    /* Exemplo de busca em assistentes de inteligência artificial */
+    .ai-proof-box {
+      background: #141416; border: 1px solid rgba(255,255,255,.26);
+      border-radius: 16px; overflow: hidden; margin-bottom: 11px; cursor: zoom-in;
+      box-shadow: 0 14px 30px rgba(15, 2, 7, .38);
+      transition: transform .25s var(--ease), border-color .25s var(--ease);
+    }
+    .ai-proof-box:hover { transform: translateY(-2px); border-color: #FFD0DC; }
+    .ai-proof-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 11px; background: #1F1F24; border-bottom: 1px solid rgba(255,255,255,.10);
+      font-size: 10.5px; font-weight: 700; color: #F5E7EC;
+    }
+    .ai-proof-bar span { display: inline-flex; align-items: center; gap: 5px; }
+    .ai-proof-bar svg { width: 13px; height: 13px; color: #FFD0DC; }
+    .ai-proof-zoom {
+      background: rgba(255,255,255,.12); color: #FFD1DD; border-radius: 999px; padding: 2px 8px; font-size: 9.5px;
+    }
+    .ai-proof-box img { display: block; width: 100%; height: auto; }
+    .geo-honest-note {
+      margin-top: auto;
+      background: rgba(0, 0, 0, 0.24);
+      border-left: 3px solid var(--champagne);
+      border-radius: 0 12px 12px 0;
+      padding: 10px 12px;
+      font-size: 12px;
+      color: #FCEAEF;
+      line-height: 1.45;
+    }
+
+    .tech-outcome-grid { display: grid; gap: 10px; margin: 14px 0 18px; }
+    .tech-feat { display: flex; gap: 12px; align-items: center; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22); border-radius: 18px; padding: 13px; }
+    .tech-feat .ico { width: 38px; height: 38px; border-radius: 11px; background: #fff; color: var(--crimson); display: grid; place-items: center; flex-shrink: 0; }
+    .tech-feat strong { display: block; font-size: 13.5px; margin-bottom: 1px; color: #FFFFFF; }
+    .tech-feat p { font-size: 12px; color: #FCEAEF; line-height: 1.38; margin: 0; }
+
+    .roi-banner { background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.32); border-radius: 18px; padding: 16px; display: flex; align-items: flex-start; gap: 12px; }
+    .roi-banner svg { color: #FFD0DC; margin-top: 2px; }
+    .roi-banner strong { display: block; font-family: var(--font-serif); font-size: 21px; line-height: 1.15; color: #FFD0DC; margin-bottom: 4px; }
+    .roi-banner p { font-size: 12.8px; color: #FFF5F7; }
+
+    /* ================= 06 PROPOSTA COMERCIAL (Redesign Limpo & Editorial) ================= */
+    .proposal-band {
+      background: linear-gradient(180deg, #EFE3D5 0%, #F6EFE6 100%);
+      color: var(--ink);
+      padding: 40px 0 64px;
+      scroll-margin-top: 74px;
+    }
+    .proposal-sheet {
+      position: relative;
+      background: #FCF6EE;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(255, 255, 255, 0.7), transparent 45%),
+        radial-gradient(circle at 90% 90%, rgba(232, 197, 165, 0.22), transparent 50%);
+      border: 1px solid rgba(116, 21, 56, 0.14);
+      border-radius: 26px;
+      padding: 22px 16px 24px;
+      box-shadow: 0 18px 46px rgba(74, 12, 34, 0.10);
+      overflow: hidden;
+    }
+    .proposal-sheet::after {
+      content: "";
+      position: absolute;
+      left: -38px;
+      bottom: -38px;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(124, 20, 56, 0.18), transparent 72%);
+      pointer-events: none;
+    }
+
+    /* Topo Proposta: título + celular PNG transparente */
+    .prop-hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .prop-hero-copy { min-width: 0; }
+    .prop-pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--wine);
+      background: #FFFFFF;
+      border: 1px solid rgba(116, 21, 56, 0.18);
+      border-radius: 999px;
+      padding: 5px 11px;
+      margin-bottom: 9px;
+      white-space: nowrap;
+    }
+    .prop-pill-tag svg { width: 13px; height: 13px; color: var(--crimson); }
+    .prop-hero-copy h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(27px, 7.2vw, 44px);
+      font-weight: 700;
+      line-height: 1.03;
+      letter-spacing: -.02em;
+      color: var(--wine);
+      margin-bottom: 7px;
+    }
+    .prop-hero-copy h2 em { font-style: italic; color: var(--wine-mid); font-weight: 600; }
+    .prop-hero-copy p { font-size: 13.5px; color: var(--muted); line-height: 1.45; max-width: 440px; }
+    .prop-phone-art {
+      width: min(268px, 80%);
+      margin: 2px auto 0;
+      justify-self: center;
+      flex-shrink: 0;
+    }
+    .prop-phone-art img { width: 100%; height: auto; display: block; }
+
+    /* Cronograma em 4 etapas (Vertical no mobile, 4 colunas conectadas no desktop) */
+    .timeline-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 11px;
+      padding-left: 38px;
+      margin-bottom: 10px;
+    }
+    .timeline-grid::before {
+      content: "";
+      position: absolute;
+      left: 15px;
+      top: 18px;
+      bottom: 18px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--wine) 0%, rgba(196, 30, 74, 0.35) 100%);
+      border-radius: 2px;
+    }
+    .timeline-step { position: relative; display: block; }
+    .timeline-num {
+      position: absolute;
+      left: -38px;
+      top: 14px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--wine);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      border: 3px solid #FCF6EE;
+      box-shadow: 0 4px 12px rgba(74, 12, 34, 0.22);
+      z-index: 2;
+    }
+    .timeline-card {
+      background: #F6ECE1;
+      border: 1px solid rgba(116, 21, 56, 0.12);
+      border-radius: 16px;
+      padding: 13px 14px;
+      height: 100%;
+    }
+    .timeline-days {
+      display: block;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--wine);
+      margin-bottom: 2px;
+    }
+    .timeline-title {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--crimson-dark);
+      margin-bottom: 4px;
+    }
+    .timeline-card p { font-size: 12px; color: var(--muted); line-height: 1.42; margin: 0; }
+    .timeline-note {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.45;
+      margin: 4px 0 18px;
+      text-align: center;
+    }
+
+    /* Selo de Oferta Especial 20% OFF de alto impacto */
+    .offer-stamp-wrap {
+      display: flex;
+      justify-content: center;
+      margin: 6px auto 22px;
+      padding-top: 14px;
+    }
+    .offer-stamp {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      background: linear-gradient(155deg, #9A1136 0%, #6D0824 55%, #4A0518 100%);
+      border: 1.5px solid rgba(255, 224, 178, 0.34);
+      border-radius: 22px;
+      padding: 24px 20px 18px;
+      text-align: center;
+      color: #FFFBF4;
+      box-shadow: 0 18px 36px rgba(74, 8, 28, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      transform: rotate(-1.2deg);
+    }
+    .offer-stamp-pill {
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-1deg);
+      background: linear-gradient(135deg, #FFCC5C, #F6A828);
+      color: #2D0914;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      padding: 6px 18px;
+      border-radius: 10px;
+      white-space: nowrap;
+      box-shadow: 0 6px 16px rgba(45, 9, 20, 0.25);
+    }
+    .offer-stamp-main {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+    .offer-stamp-num {
+      font-size: clamp(62px, 16vw, 82px);
+      font-weight: 800;
+      line-height: .88;
+      letter-spacing: -.04em;
+      color: #FFF8EC;
+      text-shadow: 0 4px 12px rgba(20, 2, 8, 0.35);
+    }
+    .offer-stamp-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: .9;
+    }
+    .offer-stamp-pct {
+      font-size: clamp(28px, 7.5vw, 38px);
+      font-weight: 800;
+      color: #FFF8EC;
+    }
+    .offer-stamp-off {
+      font-size: clamp(22px, 6vw, 29px);
+      font-weight: 800;
+      letter-spacing: .02em;
+      color: #FFBE44;
+    }
+    .offer-sparks {
+      width: 24px;
+      height: 28px;
+      color: #FFBE44;
+      align-self: flex-start;
+      margin-top: -4px;
+      margin-left: 2px;
+      flex-shrink: 0;
+    }
+    .offer-stamp-sub {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #FFF3E8;
+      line-height: 1.35;
+      margin: 4px auto 8px;
+      max-width: 250px;
+    }
+    .offer-stamp-line {
+      display: block;
+      width: 165px;
+      height: 8px;
+      margin: 0 auto;
+      color: #FFBE44;
+    }
+
+    /* Composição dos Valores */
+    .prop-section-label {
+      font-family: var(--font-serif);
+      font-size: clamp(21px, 5vw, 25px);
+      font-weight: 700;
+      color: var(--wine);
+      margin-bottom: 8px;
+    }
+    .prop-ledger {
+      background: rgba(255, 253, 251, 0.72);
+      border: 1px solid rgba(116, 21, 56, 0.12);
+      border-radius: 18px;
+      padding: 4px 14px;
+      margin-bottom: 14px;
+    }
+    .prop-ledger-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 2px;
+      border-bottom: 1px solid rgba(116, 21, 56, 0.10);
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .prop-ledger-row:last-child { border-bottom: none; }
+    .prop-ledger-val { font-weight: 700; color: var(--wine); white-space: nowrap; }
+    .prop-included-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      color: var(--crimson-dark);
+      background: var(--rose-tint);
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .prop-discount-val { font-weight: 800; color: var(--crimson); white-space: nowrap; }
+    .prop-ledger-row.is-total {
+      background: linear-gradient(90deg, #FBE6EA 0%, #F7DCE2 100%);
+      margin: 4px -10px 6px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      border-bottom: none;
+    }
+    .prop-ledger-row.is-total span:first-child { font-size: 15px; font-weight: 800; color: var(--wine); }
+    .prop-final-amount {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 6.2vw, 31px);
+      font-weight: 700;
+      color: var(--wine);
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    /* Três cards de pagamento (40% + 30% + 30%) */
+    .pay-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .pay-tile {
+      background: #FFFFFF;
+      border: 1px solid rgba(116, 21, 56, 0.13);
+      border-radius: 16px;
+      padding: 12px 8px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(74, 12, 34, 0.06);
+    }
+    .pay-tile b {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: clamp(25px, 6.5vw, 34px);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--wine);
+    }
+    .pay-tile span {
+      display: block;
+      font-size: clamp(10.5px, 2.7vw, 12px);
+      font-weight: 600;
+      color: var(--muted);
+      margin: 3px 0 4px;
+    }
+    .pay-tile strong {
+      display: block;
+      font-size: clamp(12.5px, 3.3vw, 16px);
+      font-weight: 800;
+      color: var(--wine);
+      white-space: nowrap;
+    }
+    /* Banner Bônus Exclusivo (PNG transparente puro, sem fundo branco) */
+    .proposal-bonus-banner {
+      background: transparent;
+      margin: 0 0 18px;
+      display: flex;
+      justify-content: center;
+    }
+    .proposal-bonus-banner picture { width: 100%; display: block; }
+    .proposal-bonus-banner img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Botões finais (Aprovar proposta + Falar pelo WhatsApp) */
+    .prop-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+    }
+    .prop-actions .btn-primary,
+    .prop-actions .btn-secondary {
+      width: 100%;
+      max-width: 340px;
+      font-size: 14.5px;
+    }
+    .prop-actions .btn-secondary {
+      background: #FFFFFF;
+      border-color: rgba(116, 21, 56, 0.22);
+      color: var(--wine);
+    }
+
+    /* ================= 05 CONVERSÃO (areia) ================= */
+    .conversion-board { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 18px 14px; box-shadow: var(--shadow-soft); margin-bottom: 14px; }
+    .conv-tier-label { font-size: 10.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--crimson); text-align: center; margin-bottom: 10px; }
+    .conv-sources { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .source-node { background: var(--surface-warm); border: 1px solid var(--line); border-radius: 14px; padding: 10px 6px; text-align: center; }
+    .source-icon { width: 34px; height: 34px; margin: 0 auto 5px; border-radius: 10px; background: var(--rose-tint); color: var(--wine); display: grid; place-items: center; }
+    .source-node b { display: block; font-size: 12px; color: var(--wine); }
+    .source-node span { display: block; font-size: 10px; color: var(--muted); line-height: 1.25; margin-top: 2px; }
+    .svg-connector { display: flex; justify-content: center; padding: 3px 0; color: var(--crimson); }
+    .svg-connector svg { width: 100%; max-width: 340px; height: 36px; overflow: visible; }
+    .svg-connector .flow { stroke-dasharray: 5 4; animation: dash 1s linear infinite; }
+    .cta-pill-node { background: linear-gradient(135deg, var(--rose-tint), #FFF5F7); border: 1.5px solid rgba(196,30,74,.32); border-radius: 16px; padding: 12px; text-align: center; max-width: 520px; margin: 0 auto; }
+    .cta-pill-node b { display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: var(--crimson); margin-bottom: 2px; }
+    .cta-pill-node span { font-family: var(--font-serif); font-size: 18px; font-weight: 700; color: var(--wine); font-style: italic; line-height: 1.2; display: block; }
+    .conv-paths { display: grid; gap: 10px; margin-top: 4px; }
+    .hub-path { background: var(--grad-wine); color: #fff; border-radius: 18px; padding: 16px 14px; }
+    .path-badge { display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; background: rgba(255,255,255,.18); color: #FFD1DD; padding: 4px 9px; border-radius: 999px; margin-bottom: 7px; }
+    .hub-path h3 { font-family: var(--font-serif); font-size: 23px; line-height: 1.08; margin-bottom: 4px; }
+    .hub-path p { font-size: 12.5px; color: #FCEAEF; margin-bottom: 10px; }
+    .hub-arrow-inline { display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.26); border-radius: 12px; padding: 9px 11px; font-size: 12px; }
+    .alt-path { background: var(--surface-warm); border: 1.5px dashed rgba(116,21,56,.35); border-radius: 18px; padding: 15px 14px; display: flex; flex-direction: column; gap: 9px; }
+    .alt-path .path-badge { background: var(--rose-tint); color: var(--crimson-dark); width: fit-content; margin-bottom: 0; }
+    .alt-path h3 { font-family: var(--font-serif); font-size: 22px; color: var(--wine); }
+    .alt-path p { font-size: 12.5px; color: var(--muted); }
+    .wa-preview { display: flex; align-items: center; gap: 8px; background: #E9FBF0; border: 1px solid #BCE9CD; color: #165934; font-size: 12px; font-weight: 600; padding: 9px 11px; border-radius: 12px; }
+
+    .routine-card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 15px; box-shadow: var(--shadow-soft); }
+    .routine-card h3 { font-family: var(--font-serif); font-size: 21px; font-weight: 700; color: var(--wine); margin-bottom: 10px; line-height: 1.1; }
+    .routine-grid { display: grid; gap: 8px; }
+    .routine-pill { background: var(--surface-warm); border: 1px solid var(--line); border-left: 4px solid var(--crimson); border-radius: 13px; padding: 9px 12px; }
+    .routine-pill b { display: block; font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--crimson); }
+    .routine-pill strong { display: block; font-size: 13.5px; color: var(--wine); margin: 1px 0; }
+    .routine-pill span { font-size: 11.5px; color: var(--muted); }
+
+    /* ================= FOOTER / FLOAT CTA / LIGHTBOX ================= */
+    footer { position: relative; margin-top: -26px; border-radius: 28px 28px 0 0; background-color: var(--bg-sand); background-image: var(--sand-grain); border-top: 1px solid var(--line); color: var(--ink); padding: 24px 0 82px; }
+    .footer-inner { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; }
+    .footer-logo { height: 28px; width: auto; }
+    .footer-copy { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .footer-copy strong { color: var(--wine); }
+
+    .float-cta { position: fixed; z-index: 35; left: 50%; bottom: 14px; transform: translate(-50%, 160%); display: inline-flex; align-items: center; gap: 9px; background: linear-gradient(135deg, var(--crimson), var(--crimson-vivid)); color: #fff; font-size: 12.5px; font-weight: 800; padding: 12px 18px; border-radius: 999px; box-shadow: 0 16px 34px rgba(196,30,74,.45); transition: transform .42s var(--ease); white-space: nowrap; }
+    .float-cta.show { transform: translate(-50%, 0); }
+    .float-cta i { width: 8px; height: 8px; border-radius: 50%; background: #fff; animation: pulseRingW 1.8s infinite; }
+
+    .lightbox { position: fixed; inset: 0; z-index: 90; background: rgba(34,6,16,.92); backdrop-filter: blur(6px); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px; opacity: 0; pointer-events: none; transition: opacity .22s ease; }
+    .lightbox.open { opacity: 1; pointer-events: auto; }
+    .lightbox-close { position: absolute; top: 14px; right: 14px; width: 42px; height: 42px; border-radius: 50%; background: #fff; color: var(--wine); font-size: 20px; font-weight: 700; display: grid; place-items: center; }
+    .lightbox img { max-height: 82vh; max-width: 100%; border-radius: 14px; object-fit: contain; box-shadow: 0 20px 50px rgba(0,0,0,.45); }
+    .lightbox-caption { color: #FFF3F6; font-size: 13px; text-align: center; margin-top: 10px; max-width: 600px; }
+
+    /* ================= MOBILE ================= */
+    @media (max-width: 519px) {
+      .container { width: min(1100px, calc(100% - 24px)); }
+      .topbar-inner { min-height: 60px; gap: 8px; }
+      .brand-group { flex: 1 1 auto; gap: 7px; overflow: hidden; }
+      .e72-badge img { height: 30px; }
+      .brand-divider { display: block; height: 21px; }
+      .brand-title {
+        display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis;
+        font-size: clamp(12px, 3.6vw, 14px); line-height: 1.15;
+      }
+      .header-actions { gap: 0; }
+      .now-label { display: none; }
+      .hamburger { width: 40px; height: 40px; border-radius: 11px; }
+      .mobile-menu { inset: 61px 0 0; padding-left: 16px; padding-right: 16px; }
+    }
+    @media (max-width: 359px) {
+      .e72-badge img { height: 27px; }
+      .brand-title { font-size: 12px; }
+      .hamburger { width: 38px; height: 38px; }
+      .pay-cards { gap: 5px; }
+      .pay-tile { padding: 11px 4px; }
+      .pay-tile span { font-size: 10px; }
+      .pay-tile strong { font-size: 12px; }
+      .prop-ledger { padding-left: 10px; padding-right: 10px; }
+      .prop-ledger-row { gap: 8px; font-size: 12px; }
+    }
+
+    /* ================= TABLET / DESKTOP ================= */
+    @media (min-width: 520px) { .brand-divider, .brand-title { display: block; } }
+    @media (min-width: 640px) {
+      .hero-attribution { display: inline-flex; }
+      .hero .eyebrow { display: inline-flex; }
+      .hero-cta { flex-direction: row; }
+      .hero-cta .btn-primary, .hero-cta .btn-secondary, .prop-actions .btn-primary, .prop-actions .btn-secondary { width: auto; }
+      .prop-actions { flex-direction: row; }
+      .prop-actions .btn-primary, .prop-actions .btn-secondary { min-width: 220px; }
+      .missing-grid, .conv-paths, .loose-grid { grid-template-columns: repeat(2, 1fr); }
+      .routine-grid, .bonus-counts { grid-template-columns: repeat(3, 1fr); }
+      .evolve-list { grid-template-columns: repeat(3, 1fr); }
+      .evolve-card { grid-template-columns: 1fr; padding-top: 20px; }
+      .evolve-ico { grid-row: auto; }
+      .embedded-evolve { padding: 26px 22px 22px; }
+      .embedded-evolve .evolve-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .embedded-evolve .evolve-card:last-child { grid-column: 1 / -1; }
+      .kpi-grid { grid-template-columns: repeat(3, 1fr); }
+      .kpi-card.wide { grid-column: auto; display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+      .week-dots { margin-top: auto; padding-top: 11px; }
+      .perf-row { grid-template-columns: 1fr auto; align-items: center; gap: 6px 14px; }
+      .perf-row-top { grid-column: 1 / 2; }
+      .perf-metrics { grid-column: 2 / 3; grid-row: 1 / 3; justify-content: flex-end; }
+      .perf-bar-wrap { grid-column: 1 / 2; }
+      .brand-matrix { grid-template-columns: repeat(2, 1fr); }
+      .brand-matrix .matrix-row:last-child { grid-column: 1 / -1; }
+      .prop-phone-art { width: 280px; }
+      .pay-cards { gap: 12px; max-width: 680px; margin-left: auto; margin-right: auto; }
+    }
+    @media (min-width: 880px) {
+      .hamburger, .mobile-menu, .now-label, .float-cta { display: none !important; }
+      .e72-badge img { height: 36px; }
+      .brand-title { font-size: 19px; }
+      .nav-desktop { display: flex; align-items: center; gap: 18px; }
+      .nav-desktop a { position: relative; font-size: 13px; font-weight: 600; color: var(--muted); padding: 8px 2px; transition: color .2s ease; }
+      .nav-desktop a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 1px; height: 3px; border-radius: 999px; background: var(--crimson); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease); }
+      .nav-desktop a:hover, .nav-desktop a.active { color: var(--crimson); }
+      .nav-desktop a.active { font-weight: 800; }
+      .nav-desktop a.active::after { transform: scaleX(1); }
+      .band { padding: 72px 0 84px; }
+      .embedded-evolve { padding: 30px 28px 26px; }
+      .embedded-evolve .evolve-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .embedded-evolve .evolve-card:last-child { grid-column: auto; }
+      .hero { padding: 38px 0 0; }
+      .hero-grid { grid-template-columns: 1.08fr .92fr; gap: 40px; align-items: end; }
+      .hero-copy { padding-bottom: 68px; }
+      .hero-ambient-preview { padding-top: 10px; justify-content: flex-end; }
+      .ambient-glow { width: 420px; height: 340px; right: 20px; }
+      .glass-site-ghost {
+        max-width: 440px;
+        border-radius: 22px 22px 0 0;
+        transform: rotate(-2.2deg) translateY(8px);
+        transform-origin: bottom center;
+        -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,1) 76%, rgba(0,0,0,0.88) 100%);
+        mask-image: linear-gradient(180deg, rgba(0,0,0,1) 76%, rgba(0,0,0,0.88) 100%);
+      }
+      .glass-site-ghost img { height: 430px; }
+      .preview-wrap { grid-template-columns: .9fr 1.1fr; align-items: center; gap: 40px; }
+      .site-view { height: 500px; }
+      .tech-steps-bar { grid-template-columns: repeat(3, 1fr); }
+      .pdf-flow { grid-template-columns: 1.12fr .88fr; gap: 18px; }
+      .seo-geo-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+      .tech-outcome-grid { grid-template-columns: repeat(3, 1fr); }
+      .bonus-inline-card { padding: 28px; }
+      .bonus-flow { display: grid; grid-template-columns: 1.18fr .82fr; gap: 26px; align-items: center; }
+      .bonus-media { margin: 0; }
+      .proposal-sheet { padding: 38px 36px 40px; }
+      .prop-hero { grid-template-columns: 1.25fr .75fr; gap: 26px; margin-bottom: 24px; }
+      .prop-phone-art { width: 290px; margin: 0; justify-self: end; }
+      .timeline-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+        padding-left: 0;
+        padding-top: 22px;
+        margin-bottom: 12px;
+      }
+      .timeline-grid::before {
+        left: 12%;
+        right: 12%;
+        top: 17px;
+        bottom: auto;
+        width: auto;
+        height: 2px;
+        background: linear-gradient(90deg, var(--wine), var(--crimson), var(--wine));
+      }
+      .timeline-num {
+        left: 50%;
+        top: -22px;
+        transform: translateX(-50%);
+        width: 34px;
+        height: 34px;
+      }
+      .timeline-card { text-align: center; padding: 22px 13px 16px; }
+      .footer-inner { flex-direction: row; justify-content: space-between; text-align: left; }
+      footer { padding: 30px 0 36px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+      html.js .rv, html.js .split-words .w > span { opacity: 1 !important; transform: none !important; filter: none !important; }
+      .kpi-meter i, .perf-bar { transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ícones SVG uniformes -->
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2.5"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-arrows" viewBox="0 0 24 24"><polyline points="8 7 3 12 8 17"/><polyline points="16 7 21 12 16 17"/><line x1="3" y1="12" x2="21" y2="12"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><polygon points="22 7 16 12 22 17 22 7"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></symbol>
+    <symbol id="i-mappin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  </svg>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#abertura" class="brand-group" aria-label="Início">
+        <span class="e72-badge"><img src="e72_logo_transparente_alta_resolucao.png" alt="Logo e72"></span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-title">Studio Rayane Medeiros</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#diagnostico">O Studio</a>
+        <a href="#evolucao">Próximo passo</a>
+        <a href="#tecnologia">Presença digital</a>
+        <a href="#exemplos">Exemplos</a>
+        <a href="#bonus">Materiais</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#conversao">Agendamento</a>
+        <a href="#proposta">Investimento</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="now-label" id="nowLabel" aria-live="polite">Início</span>
+        <button type="button" class="hamburger" id="menuToggle" aria-label="Abrir navegação" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- MENU MOBILE -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-nav-links" aria-label="Menu mobile">
+      <a href="#abertura" class="mobile-link">Apresentação <span>00</span></a>
+      <a href="#diagnostico" class="mobile-link">O que o Studio já tem <span>01</span></a>
+      <a href="#evolucao" class="mobile-link">Próximo passo <span>02</span></a>
+      <a href="#tecnologia" class="mobile-link">Presença digital <span>3–4</span></a>
+      <a href="#exemplos" class="mobile-link">Exemplos <span>03</span></a>
+      <a href="#bonus" class="mobile-link">8 modelos de conteúdo <span>+</span></a>
+      <a href="#recursos" class="mobile-link">Recursos <span>04</span></a>
+      <a href="#conversao" class="mobile-link">Do post ao agendamento <span>05</span></a>
+      <a href="#proposta" class="mobile-link">Investimento <span>06</span></a>
+    </nav>
+    <div style="padding-top:16px;">
+      <a href="#proposta" class="btn-primary mobile-link">Ver investimento</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===== 00 · ABERTURA (vinho com prévia translúcida orgânica) ===== -->
+    <section class="hero" id="abertura">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-attribution rv">
+              <img src="e72_logo_transparente_alta_resolucao.png" alt="e72">
+              <span>Proposta de <strong>Ericson Tenório</strong> para <strong>Rayane Medeiros</strong></span>
+            </div>
+            <div class="eyebrow rv" style="--d:.06s">Campina Grande · Paraíba · @studio.rayanemedeiros</div>
+            <h1 class="split-words" id="heroTitle">Sua marca já tem história e confiança. Vamos dar forma à <em>próxima fase.</em></h1>
+            <p class="hero-subtitle rv" style="--d:.28s">Unir sua especialização em tricologia e saúde capilar a uma identidade marcante, site próprio e caminho direto para o agendamento no WhatsApp.</p>
+            <div class="hero-cta rv" style="--d:.38s">
+              <a href="#diagnostico" class="btn-primary">Entender a oportunidade ↓</a>
+              <a href="#proposta" class="btn-secondary">Conhecer o investimento</a>
+            </div>
+          </div>
+
+          <!-- Prévia limpa e direta do novo site (apenas demonstrativa, sem zoom) -->
+          <aside class="hero-ambient-preview rv" data-anim="zoom" style="--d:.16s" aria-label="Prévia do novo site">
+            <div class="ambient-glow" aria-hidden="true"></div>
+            <div class="glass-site-ghost">
+              <img src="exemplo_site.png" alt="Prévia do conceito de site para o Studio Rayane Medeiros">
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 01 · O QUE O STUDIO JÁ CONSTRUIU (bege areia) ===== -->
+    <section class="band sand" id="diagnostico">
+      <div class="container">
+        <div class="eyebrow rv">01 · O que o Studio já construiu</div>
+        <h2 class="section-title split-words">Seu Instagram já desperta interesse. Agora, vamos dar um destino a <em>esse interesse.</em></h2>
+        <div class="diagnostic-copy rv">
+          <p>As curtidas, os comentários e os salvamentos mostram que o público se conecta com seu trabalho. E os comentários revelam o que as clientes já reconhecem: qualidade, carinho, atenção e profissionalismo.</p>
+          <p><strong class="marker-highlight">O que falta é orientar o próximo passo.</strong> Pense em alguém que vê uma promoção de alisamento nos Stories: sem um CTA e um link direto, ela precisa voltar à bio, procurar o caminho e pode se perder antes de chamar.</p>
+        </div>
+
+        <div class="cta-examples rv" aria-label="Exemplos de chamadas para ação nos Stories">
+          <button type="button" class="cta-example" data-lightbox-src="CTA01.png" data-lightbox-caption="Exemplo 1 de chamada para ação nos Stories" aria-label="Ampliar exemplo 1 de CTA">
+            <img src="CTA01.png" alt="Exemplo 1 de chamada para ação nos Stories" loading="lazy" decoding="async">
+          </button>
+          <button type="button" class="cta-example" data-lightbox-src="CTA02.jpg" data-lightbox-caption="Exemplo 2 de chamada para ação nos Stories" aria-label="Ampliar exemplo 2 de CTA">
+            <img src="CTA02.jpg" alt="Exemplo 2 de chamada para ação nos Stories" loading="lazy" decoding="async">
+          </button>
+          <button type="button" class="cta-example" data-lightbox-src="CTA03.png" data-lightbox-caption="Exemplo 3 de chamada para ação nos Stories" aria-label="Ampliar exemplo 3 de CTA">
+            <img src="CTA03.png" alt="Exemplo 3 de chamada para ação nos Stories" loading="lazy" decoding="async">
+          </button>
+        </div>
+
+        <div class="ig-profile-card rv">
+          <div class="ig-avatar-ring">
+            <img src="rayane_perfil.jpg" alt="Foto de perfil do Instagram @studio.rayanemedeiros">
+          </div>
+          <div class="ig-profile-meta">
+            <div class="ig-handle-row">
+              <strong>@studio.rayanemedeiros</strong>
+              <span class="ig-verified-pill"><svg class="icon" style="width:11px;height:11px"><use href="#i-insta"/></svg> Perfil analisado</span>
+            </div>
+            <p>Rayane Medeiros · Especialista em Tricologia e Saúde Capilar · Santa Cruz, Campina Grande - PB</p>
+          </div>
+          <div class="ig-profile-stats">
+            <span class="ig-stat-chip"><svg class="icon"><use href="#i-users"/></svg> 1.132 seguindo</span>
+            <span class="ig-stat-chip"><svg class="icon"><use href="#i-star"/></svg> Tricologia &amp; Terapia</span>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card rv" data-anim="zoom">
+            <div class="kpi-top">
+              <div class="kpi-ico"><svg class="icon"><use href="#i-image"/></svg></div>
+              <span class="kpi-tag">Acervo ativo</span>
+            </div>
+            <div class="kpi-num"><span data-count-to="241">241</span></div>
+            <span class="kpi-label">Publicações</span>
+            <span class="kpi-sub">Conteúdo e história do Studio</span>
+            <div class="kpi-foot">
+              <div class="kpi-meter" aria-hidden="true"><i style="width:88%"></i></div>
+              <span class="kpi-foot-note"><svg class="icon"><use href="#i-trend"/></svg> Constância orgânica real</span>
+            </div>
+          </div>
+
+          <div class="kpi-card rv" data-anim="zoom" style="--d:.1s">
+            <div class="kpi-top">
+              <div class="kpi-ico"><svg class="icon"><use href="#i-users"/></svg></div>
+              <span class="kpi-tag">Base local</span>
+            </div>
+            <div class="kpi-num"><span data-count-to="1801" data-count-format="pt">1.801</span></div>
+            <span class="kpi-label">Seguidores</span>
+            <span class="kpi-sub">Pessoas que acompanham seu trabalho</span>
+            <div class="kpi-foot">
+              <div class="kpi-meter" aria-hidden="true"><i style="width:76%"></i></div>
+              <span class="kpi-foot-note"><svg class="icon"><use href="#i-heart"/></svg> Público com interesse real</span>
+            </div>
+          </div>
+
+          <div class="kpi-card wide rv" data-anim="zoom" style="--d:.18s">
+            <div class="kpi-top">
+              <div class="kpi-ico"><svg class="icon"><use href="#i-calendar"/></svg></div>
+              <span class="kpi-tag">Plano editorial</span>
+            </div>
+            <div>
+              <div class="kpi-num"><span data-count-to="3">3</span><em>x por semana</em></div>
+              <span class="kpi-label">Ritmo sugerido</span>
+              <span class="kpi-sub">Uma sugestão de frequência, sem sobrecarregar a rotina</span>
+            </div>
+            <div class="week-dots" aria-hidden="true"><span>Ter</span><span>Qui</span><span>Sex</span><small>Meta sustentável</small></div>
+          </div>
+        </div>
+
+        <section class="embedded-evolve rv" id="evolucao" aria-labelledby="evolveTitle">
+          <div class="eyebrow">02 · Onde podemos avançar</div>
+          <h2 class="section-title" id="evolveTitle">Três melhorias para transformar interesse em <em>novos agendamentos.</em></h2>
+          <p class="section-lead">Sem mudar o que já funciona no atendimento: vamos conectar identidade, site e contato.</p>
+
+          <div class="evolve-list">
+            <article class="evolve-card" data-anim="left">
+              <span class="evolve-num">01</span>
+              <span class="evolve-ico"><svg class="icon"><use href="#i-star"/></svg></span>
+              <h3>Logomarca e identidade</h3>
+              <p>Uma nova logomarca como ponto de partida, acompanhada de cores, tipografia e elementos visuais que representem o Studio e mantenham o mesmo padrão no site e nas redes.</p>
+            </article>
+            <article class="evolve-card" data-anim="right" style="--d:.08s">
+              <span class="evolve-num">02</span>
+              <span class="evolve-ico"><svg class="icon"><use href="#i-monitor"/></svg></span>
+              <h3>Presença Digital (Site)</h3>
+              <p>Um site pensado primeiro para celular, com serviços, resultados, localização, depoimentos e campanhas organizados em um só lugar.</p>
+            </article>
+            <article class="evolve-card" data-anim="left" style="--d:.16s">
+              <span class="evolve-num">03</span>
+              <span class="evolve-ico"><svg class="icon"><use href="#i-send"/></svg></span>
+              <h3>Próximo passo</h3>
+              <p>Cada post ou Story pode convidar a cliente a saber mais, consultar uma oferta ou agendar — com um link que a leve direto à página ou ao WhatsApp.</p>
+            </article>
+          </div>
+        </section>
+
+        <div class="perf-panel rv">
+          <div class="perf-head">
+            <span class="col-badge"><svg class="icon" style="width:14px;height:14px"><use href="#i-trend"/></svg> Desempenho recente no Instagram</span>
+            <h3>As publicações já despertam interesse</h3>
+            <p class="perf-lead">Na amostra analisada, o intervalo médio entre publicações é de aproximadamente oito dias. Além disso, os posts não indicam claramente o que a pessoa deve fazer depois de se interessar. Um CTA — como “Quero saber mais”, “Agendar” ou “Falar pelo WhatsApp” — ajuda a transformar essa interação em conversa.</p>
+          </div>
+          <div class="perf-list">
+            <div class="perf-row">
+              <div class="perf-row-top">
+                <span class="perf-title">Experiência e atendimento</span>
+                <span class="perf-date">20/10</span>
+              </div>
+              <div class="perf-bar-wrap" aria-hidden="true"><div class="perf-bar" style="width:100%"></div></div>
+              <div class="perf-metrics">
+                <span class="perf-pill"><svg class="icon"><use href="#i-eye"/></svg> <strong>2.773</strong> views</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-heart"/></svg> <strong>113</strong> curtidas</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-chat"/></svg> <strong>19</strong> coment.</span>
+              </div>
+            </div>
+            <div class="perf-row">
+              <div class="perf-row-top">
+                <span class="perf-title">Terapia pós-química</span>
+                <span class="perf-date">22/10</span>
+              </div>
+              <div class="perf-bar-wrap" aria-hidden="true"><div class="perf-bar" style="width:78%"></div></div>
+              <div class="perf-metrics">
+                <span class="perf-pill"><svg class="icon"><use href="#i-eye"/></svg> <strong>2.173</strong> views</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-heart"/></svg> <strong>63</strong> curtidas</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-chat"/></svg> <strong>18</strong> coment.</span>
+              </div>
+            </div>
+            <div class="perf-row">
+              <div class="perf-row-top">
+                <span class="perf-title">Terapia capilar</span>
+                <span class="perf-date">08/10</span>
+              </div>
+              <div class="perf-bar-wrap" aria-hidden="true"><div class="perf-bar" style="width:71%"></div></div>
+              <div class="perf-metrics">
+                <span class="perf-pill"><svg class="icon"><use href="#i-eye"/></svg> <strong>1.973</strong> views</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-heart"/></svg> <strong>56</strong> curtidas</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-chat"/></svg> <strong>15</strong> coment.</span>
+              </div>
+            </div>
+            <div class="perf-row">
+              <div class="perf-row-top">
+                <span class="perf-title">Esmaltação</span>
+                <span class="perf-date">15/10</span>
+              </div>
+              <div class="perf-bar-wrap" aria-hidden="true"><div class="perf-bar" style="width:51%"></div></div>
+              <div class="perf-metrics">
+                <span class="perf-pill"><svg class="icon"><use href="#i-eye"/></svg> <strong>1.419</strong> views</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-heart"/></svg> <strong>60</strong> curtidas</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-chat"/></svg> <strong>23</strong> coment.</span>
+              </div>
+            </div>
+            <div class="perf-row">
+              <div class="perf-row-top">
+                <span class="perf-title">Progressiva</span>
+                <span class="perf-date">06/11</span>
+              </div>
+              <div class="perf-bar-wrap" aria-hidden="true"><div class="perf-bar" style="width:25%"></div></div>
+              <div class="perf-metrics">
+                <span class="perf-pill"><svg class="icon"><use href="#i-eye"/></svg> <strong>686</strong> views</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-heart"/></svg> <strong>42</strong> curtidas</span>
+                <span class="perf-pill"><svg class="icon"><use href="#i-chat"/></svg> <strong>3</strong> coment.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="strength-box rv">
+          <div class="testi-header">
+            <span class="col-badge"><svg class="icon" style="width:14px;height:14px"><use href="#i-star"/></svg> Levantamento real · Prova social</span>
+            <div class="testi-title-row">
+              <h3>O que as clientes já reconhecem</h3>
+              <span class="testi-rule" aria-hidden="true"></span>
+            </div>
+            <p class="testi-sub">Nos comentários públicos da publicação com mais visualizações (<strong>2.773</strong>), as próprias clientes destacam o cuidado e a confiança no trabalho:</p>
+          </div>
+
+          <div class="testi-card" id="testiCarousel" aria-roledescription="carousel">
+            <div class="testi-qmark" aria-hidden="true">“</div>
+            <div class="testi-viewport">
+              <div class="testi-track" id="testiTrack">
+                <article class="testi-slide">
+                  <p class="testi-quote">“Seu trabalho é impecável, feito com muito carinho e dedicação.”</p>
+                  <div class="testi-author">
+                    <img class="testi-avatar" src="cliente_1.jpg" alt="Foto ilustrativa representando cliente real do Studio">
+                    <div class="testi-author-info">
+                      <strong>Cliente do Studio · Comentário público</strong>
+                      <div class="testi-stars" aria-label="Avaliação 5 de 5 estrelas">
+                        <svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg>
+                        <span class="testi-verified-tag">Comentário real</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+                <article class="testi-slide">
+                  <p class="testi-quote">“Equipe sensacional, um atendimento excelente!”</p>
+                  <div class="testi-author">
+                    <img class="testi-avatar" src="cliente_2.jpg" alt="Foto ilustrativa representando cliente real do Studio">
+                    <div class="testi-author-info">
+                      <strong>Cliente do Studio · Comentário público</strong>
+                      <div class="testi-stars" aria-label="Avaliação 5 de 5 estrelas">
+                        <svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg>
+                        <span class="testi-verified-tag">Comentário real</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+                <article class="testi-slide">
+                  <p class="testi-quote">“Ela arrasa, excelente profissional.”</p>
+                  <div class="testi-author">
+                    <img class="testi-avatar" src="cliente_3.jpg" alt="Foto ilustrativa representando cliente real do Studio">
+                    <div class="testi-author-info">
+                      <strong>Cliente do Studio · Comentário público</strong>
+                      <div class="testi-stars" aria-label="Avaliação 5 de 5 estrelas">
+                        <svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg>
+                        <span class="testi-verified-tag">Comentário real</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+                <article class="testi-slide">
+                  <p class="testi-quote">“A ela eu confio e recomendo.”</p>
+                  <div class="testi-author">
+                    <img class="testi-avatar" src="cliente_4.jpg" alt="Foto ilustrativa representando cliente real do Studio">
+                    <div class="testi-author-info">
+                      <strong>Cliente do Studio · Comentário público</strong>
+                      <div class="testi-stars" aria-label="Avaliação 5 de 5 estrelas">
+                        <svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg>
+                        <span class="testi-verified-tag">Comentário real</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div class="testi-controls">
+              <span class="testi-caption">Depoimentos reais do Instagram · Fotos ilustrativas de como aparecerão no site novo</span>
+              <div class="testi-nav">
+                <div class="testi-dots" id="testiDots" aria-label="Navegar depoimentos">
+                  <button type="button" class="testi-dot active" data-slide="0" aria-label="Depoimento 1"></button>
+                  <button type="button" class="testi-dot" data-slide="1" aria-label="Depoimento 2"></button>
+                  <button type="button" class="testi-dot" data-slide="2" aria-label="Depoimento 3"></button>
+                  <button type="button" class="testi-dot" data-slide="3" aria-label="Depoimento 4"></button>
+                </div>
+                <button type="button" class="testi-btn" id="testiPrev" aria-label="Depoimento anterior">‹</button>
+                <button type="button" class="testi-btn" id="testiNext" aria-label="Próximo depoimento">›</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="matrix-head">O que aparece com frequência nos comentários:</p>
+          <div class="brand-matrix">
+            <div class="matrix-row"><span class="matrix-perc">Atendimento excelente</span><span class="matrix-imp">→ Experiência</span></div>
+            <div class="matrix-row"><span class="matrix-perc">Equipe sensacional</span><span class="matrix-imp">→ Pessoas e relacionamento</span></div>
+            <div class="matrix-row"><span class="matrix-perc">Profissional excelente</span><span class="matrix-imp">→ Competência</span></div>
+            <div class="matrix-row"><span class="matrix-perc">Carinho e dedicação</span><span class="matrix-imp">→ Acolhimento</span></div>
+            <div class="matrix-row"><span class="matrix-perc">Confiança e recomendação</span><span class="matrix-imp">→ Credibilidade</span></div>
+          </div>
+
+          <div class="insight-note">
+            <strong>O que isso revela:</strong> as clientes já reconhecem atendimento, competência, cuidado e confiança. A presença digital precisa transmitir esses mesmos valores — e apoiar o Studio na próxima etapa.
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ===== PRESENÇA DIGITAL · GOOGLE E IA ===== -->
+    <section class="band wine visibility-band" id="tecnologia">
+      <div class="container">
+        <div class="eyebrow rv">Presença digital · Buscas e descobertas</div>
+        <h2 class="section-title split-words">Um canal próprio que continua apresentando o <em>Studio.</em></h2>
+        <p class="section-lead rv">O Instagram continua importante para relacionamento e conteúdo. O site complementa esse trabalho: reúne informações e segue acessível quando alguém recebe um link, pesquisa pelo Studio ou volta para consultar um serviço.</p>
+
+        <div class="seo-geo-grid">
+          <article class="tech-pillar rv" data-anim="left">
+            <div class="tech-pillar-top">
+              <span class="tech-step-tag">3 · Aparecer nas buscas do Google</span>
+              <span class="ico"><svg class="icon"><use href="#i-mappin"/></svg></span>
+            </div>
+            <h3>Quando alguém procura na região, o Studio precisa estar entre as opções.</h3>
+            <p>Estas imagens registram duas buscas de referência: uma por salão em Santa Cruz e outra pelo nome do Studio. Nos resultados exibidos, outros salões aparecem com opções de site e rota.</p>
+
+            <div class="google-tabs" id="googleTabs" role="tablist" aria-label="Escolher busca real no Google">
+              <button type="button" class="google-tab active" role="tab" aria-selected="true" data-g-key="bairro">Salão em Santa Cruz</button>
+              <button type="button" class="google-tab" role="tab" aria-selected="false" data-g-key="nome">Pelo seu nome</button>
+            </div>
+
+            <div class="ai-proof-box" id="googleProofBox" data-lightbox-src="exemplo_google_bairro.jpg" data-lightbox-caption="Exemplo de busca por salão em Santa Cruz: outros salões aparecem no mapa com opções de site e rota.">
+              <div class="ai-proof-bar">
+                <span><svg class="icon"><use href="#i-search"/></svg> <span id="googleSearchQuery">“salão de beleza Santa Cruz, Campina Grande”</span></span>
+                <span class="ai-proof-zoom">Toque p/ ampliar</span>
+              </div>
+              <img id="googleProofImg" src="exemplo_google_bairro.jpg" alt="Resultado real do Google mostrando concorrentes em Santa Cruz, Campina Grande">
+              <p class="google-proof-caption" id="googleProofCaption">Nesta busca, outros salões aparecem no mapa com opções de site e rota. A proposta é criar uma página para apresentar o Studio e facilitar que ele seja encontrado.</p>
+            </div>
+
+            <div class="geo-honest-note">
+              <strong>O que o site pode fazer:</strong> reunir nome, serviços, localização e informações do Studio de forma organizada. Isso ajuda os mecanismos de busca a entender o negócio e pode ampliar as chances de aparecer em pesquisas relevantes, sem garantir uma posição específica.
+            </div>
+          </article>
+
+          <article class="tech-pillar rv" data-anim="right" style="--d:.08s">
+            <div class="tech-pillar-top">
+              <span class="tech-step-tag">4 · Buscas com inteligência artificial</span>
+              <span class="ico"><svg class="icon"><use href="#i-sparkle"/></svg></span>
+            </div>
+            <h3>As pessoas também usam assistentes de IA para tirar dúvidas.</h3>
+            <p>A imagem mostra um exemplo de pesquisa sobre cortes para cabelos ruivos. É mais uma forma de buscar referências, tirar dúvidas e conhecer possibilidades antes de escolher um serviço.</p>
+            <div class="ai-proof-box" data-lightbox-src="exemplo_chatgpt_busca.jpg" data-lightbox-caption="Exemplo real no ChatGPT: a pessoa pede dica de cabelo e a própria IA já exibe recomendações e anúncios abaixo da resposta.">
+              <div class="ai-proof-bar">
+                <span><svg class="icon"><use href="#i-sparkle"/></svg> Pesquisa real · "Cortes para ruivas maduros"</span>
+                <span class="ai-proof-zoom">Toque p/ ampliar</span>
+              </div>
+              <img src="exemplo_chatgpt_busca.jpg" alt="Exemplo real de pesquisa sobre cabelo no ChatGPT mostrando anúncios abaixo da resposta">
+            </div>
+            <div class="geo-honest-note">
+              <strong>O que o site pode fazer:</strong> ao manter serviços, especialidades e informações consistentes em um só lugar, o Studio oferece uma fonte clara para essas ferramentas consultarem. Isso pode favorecer a compreensão do negócio, sem garantir que uma IA vá recomendá-lo.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 · VEJA COMO PODE FICAR + BÔNUS TEMPLATES IA (bege areia) ===== -->
+    <section class="band sand" id="exemplos">
+      <div class="container">
+        <div class="eyebrow rv">03 · Veja como pode ficar</div>
+        <h2 class="section-title split-words">Tudo conectado, com a <em>mesma identidade.</em></h2>
+        <p class="section-lead rv">Preparamos alguns exemplos para mostrar como o site e as redes sociais podem trabalhar juntos, falando a mesma língua e mantendo o mesmo padrão visual. É esse cuidado e essa qualidade que queremos levar ao Studio. <strong>Toque nas imagens para ampliar.</strong></p>
+
+        <!-- Site em Destaque + Google Preview -->
+        <div class="preview-wrap">
+          <div class="rv" data-anim="zoom">
+            <div class="site-frame">
+              <div class="site-bar"><i></i><i></i><i></i><span>studiorayanemedeiros.com.br</span></div>
+              <div class="site-view" id="siteView" data-lightbox-src="exemplo_site.png" data-lightbox-caption="Conceito do novo site: apresentação, especialidades, antes e depois, depoimentos e botão direto de agendamento.">
+                <img src="exemplo_site.png" alt="Conceito do site para o Studio Rayane Medeiros" id="siteImg" decoding="async">
+                <span class="site-chip"><svg class="icon" style="width:14px;height:14px"><use href="#i-search"/></svg> Toque para ampliar</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="site-text rv" style="--d:.1s">
+            <h3>Uma página própria para o Studio</h3>
+            <p>A prévia mostra a navegação pelo celular, do primeiro contato até as informações de agendamento:</p>
+            <ul class="tick-list">
+              <li><svg class="icon"><use href="#i-check"/></svg> Especialidades em tricologia e saúde capilar</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Comparador interativo de antes e depois</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Depoimentos, novidades e promoções</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Agendamento no WhatsApp em 1 toque</li>
+            </ul>
+
+            <div class="google-snippet">
+              <div class="google-url"><i>R</i> studiorayanemedeiros.com.br · Campina Grande</div>
+              <div class="google-title">Studio Rayane Medeiros — Tricologia e Saúde Capilar</div>
+              <div class="google-desc">Tratamentos capilares personalizados, alisamentos, manicure e sobrancelhas. Veja resultados reais e agende sua avaliação pelo WhatsApp.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carrossel e Posts -->
+        <div class="loose-grid">
+          <div class="loose-card rv" data-lightbox-src="Carrossel%20de%20Beleza%20e%20Cuidado%20Especial.png" data-lightbox-caption="Carrossel educativo: sequência de 5 telas com a mesma assinatura visual.">
+            <div class="loose-label">Carrossel educativo <small><svg class="icon" style="width:14px;height:14px"><use href="#i-search"/></svg> ampliar</small></div>
+            <img src="Carrossel%20de%20Beleza%20e%20Cuidado%20Especial.png" alt="Conceito de carrossel educativo para Instagram" loading="lazy" decoding="async">
+          </div>
+          <div class="loose-card rv" style="--d:.1s" data-lightbox-src="exemplo_posts.png" data-lightbox-caption="Posts padronizados: cabelos, manicure, pedicure, sobrancelhas, pele e combos.">
+            <div class="loose-label">Posts de serviços e combos <small><svg class="icon" style="width:14px;height:14px"><use href="#i-search"/></svg> ampliar</small></div>
+            <img src="exemplo_posts.png" alt="Conceito de posts individuais padronizados" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <!-- BÔNUS INCLUSO NA PROPOSTA (logo abaixo do carrossel e posts) -->
+        <div class="bonus-inline-card rv" id="bonus">
+          <span class="bonus-pill"><svg class="icon" style="width:14px;height:14px"><use href="#i-gift"/></svg> Bônus incluso na proposta</span>
+          <h3>8 modelos para manter a identidade nas publicações</h3>
+          <p>A proposta inclui <strong>8 modelos prontos</strong> — 5 posts e 3 carrosséis — com uma orientação de IA para adaptar o conteúdo de cada peça. Assim, o Studio tem uma base visual consistente para divulgar serviços, novidades e campanhas.</p>
+
+          <div class="bonus-counts">
+            <div class="bonus-count"><strong data-count-to="5">5</strong><div><b>Posts individuais</b><span>Serviços, avisos e campanhas</span></div></div>
+            <div class="bonus-count"><strong data-count-to="3">3</strong><div><b>Carrosséis</b><span>Conteúdos educativos em até 5 telas</span></div></div>
+            <div class="bonus-count"><strong data-count-to="8">8</strong><div><b>Orientações de IA</b><span>Uma para cada modelo</span></div></div>
+          </div>
+
+          <div class="bonus-flow">
+            <div class="bonus-media" data-lightbox-src="exemplo_uso_template_ia.jpg" data-lightbox-caption="Escolha um dos 8 templates, envie uma nova foto, ajuste o tema no prompt e receba uma arte nova no padrão do Studio.">
+              <img src="exemplo_uso_template_ia.jpg" alt="Fluxo de como usar os templates reaproveitáveis com IA" loading="lazy" decoding="async">
+            </div>
+            <div>
+              <ol class="bonus-steps">
+                <li><b>1</b><span><strong>Escolha o formato:</strong> um dos 5 posts ou 3 carrosséis.</span></li>
+                <li><b>2</b><span><strong>Atualize a foto:</strong> use uma imagem recente do trabalho realizado.</span></li>
+                <li><b>3</b><span><strong>Adapte o texto:</strong> use a orientação de IA e ajuste ao tema da publicação.</span></li>
+                <li><b>4</b><span><strong>Revise e publique:</strong> confira as informações e mantenha a identidade visual.</span></li>
+              </ol>
+              <div class="prompt-box">
+                <div class="prompt-box-head">
+                  <span><svg class="icon" style="width:14px;height:14px"><use href="#i-sparkle"/></svg> Exemplo de orientação para IA</span>
+                  <button type="button" class="btn-copy-prompt" id="copyPromptBtn">Copiar exemplo</button>
+                </div>
+                <p id="promptExampleText">Use o modelo do Studio Rayane Medeiros como referência. Crie uma publicação sobre cuidados com as mãos para uma campanha de Natal, usando esta nova foto de manicure. Mantenha as cores e o estilo visual da marca, revise o texto e finalize com um convite para agendar pelo WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 · RECURSOS DO SITE E CAMPANHAS (vinho) ===== -->
+    <section class="band wine" id="recursos">
+      <div class="container">
+        <div class="eyebrow rv">04 · O que muda na prática</div>
+        <h2 class="section-title split-words">Mais formas de mostrar seu trabalho, ser encontrado e <em>receber agendamentos.</em></h2>
+        <p class="section-lead rv">O site valoriza seus resultados, as campanhas facilitam a resposta e a presença nas buscas ajuda novas clientes a encontrar informações confiáveis sobre o Studio.</p>
+
+        <!-- Infográfico rápido em 3 passos -->
+        <div class="tech-steps-bar rv">
+          <div class="tech-step-chip">
+            <span class="tech-step-num" aria-hidden="true"><svg class="icon"><use href="#i-monitor"/></svg></span>
+            <div><strong>Site e resultados</strong><span>Apresenta serviços e transformações</span></div>
+          </div>
+          <div class="tech-step-chip">
+            <span class="tech-step-num" aria-hidden="true"><svg class="icon"><use href="#i-file"/></svg></span>
+            <div><strong>Cards para campanhas</strong><span>PDF com botões para cada ação</span></div>
+          </div>
+          <div class="tech-step-chip">
+            <span class="tech-step-num" aria-hidden="true"><svg class="icon"><use href="#i-search"/></svg></span>
+            <div><strong>Google e assistentes de IA</strong><span>Informações organizadas para buscas</span></div>
+          </div>
+        </div>
+
+        <!-- 1. Tecnologia no site logo acima: Antes e Depois interativo + 3 ganhos práticos -->
+        <div class="ba-showcase rv" id="antesDepois">
+          <div class="ba-showcase-head">
+            <span class="ba-step-badge">1 · No site · Resultado em destaque</span>
+            <h3>A cliente pode comparar o antes e depois</h3>
+            <p>No site, ela escolhe o serviço e arrasta a barra para visualizar a diferença. Uma forma simples de apresentar resultados com autorização das clientes:</p>
+          </div>
+
+          <div class="ba-tabs" role="tablist" aria-label="Escolher transformação">
+            <button type="button" class="ba-tab active" role="tab" aria-selected="true" data-ba-key="cabelo">Cabelo</button>
+            <button type="button" class="ba-tab" role="tab" aria-selected="false" data-ba-key="sobrancelha">Sobrancelha</button>
+            <button type="button" class="ba-tab" role="tab" aria-selected="false" data-ba-key="unhas">Unhas</button>
+          </div>
+
+          <div class="ba" id="ba" role="slider" tabindex="0" aria-label="Comparador de antes e depois. Arraste para os lados." aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <div class="ba-layer"><img id="baAfterImg" src="cabelo_depois.jpg" alt="Resultado depois do tratamento" draggable="false"></div>
+            <div class="ba-layer ba-before"><img id="baBeforeImg" src="cabelo_antes.jpg" alt="Estado antes do tratamento" draggable="false"></div>
+            <span class="ba-tag b">Antes</span>
+            <span class="ba-tag a">Depois</span>
+            <div class="ba-handle"><span class="ba-knob"><svg class="icon"><use href="#i-arrows"/></svg></span></div>
+            <span class="ba-hint">↔ Arraste para comparar</span>
+          </div>
+          <p class="ba-caption-live" id="baCaptionLive">Terapia capilar e alinhamento: brilho, maciez e controle de frizz.</p>
+          <p class="ba-legal-note">Simulação demonstrativa. No site final, o comparador exibe os resultados reais dos tratamentos com autorização das clientes.</p>
+        </div>
+
+        <div class="tech-outcome-grid">
+          <div class="tech-feat rv">
+            <span class="ico"><svg class="icon"><use href="#i-monitor"/></svg></span>
+            <div><strong>Experiência feita para celular</strong><p>Textos, imagens e botões pensados para leitura e navegação no celular.</p></div>
+          </div>
+          <div class="tech-feat rv" style="--d:.08s">
+            <span class="ico"><svg class="icon"><use href="#i-arrows"/></svg></span>
+            <div><strong>Resultado fácil de comparar</strong><p>A barra permite visualizar o antes e depois de forma simples e direta.</p></div>
+          </div>
+          <div class="tech-feat rv" style="--d:.16s">
+            <span class="ico"><svg class="icon"><use href="#i-chat"/></svg></span>
+            <div><strong>Contato no caminho certo</strong><p>O botão de cada serviço abre o WhatsApp com uma mensagem relacionada à escolha.</p></div>
+          </div>
+        </div>
+
+        <!-- 2. Campanhas: Card Interativo em PDF -->
+        <div class="pdf-card-panel rv" id="cardPdf">
+          <span class="pdf-head-badge"><svg class="icon"><use href="#i-file"/></svg> 2 · Campanhas que levam à ação</span>
+          <h3>Uma campanha que a cliente consegue abrir e usar.</h3>
+          <p class="pdf-lead">Além da arte para as redes, o Studio poderá enviar um <strong>PDF interativo pelo WhatsApp</strong>. Dentro dele, os botões levam ao agendamento, a uma oferta ou a outras informações.</p>
+          <div class="pdf-highlight-line">Cada botão direciona para o próximo passo da campanha: agendar, aproveitar uma oferta ou conhecer melhor o serviço.</div>
+
+          <div class="pdf-flow">
+            <div class="pdf-visual-card" data-lightbox-src="card_interativo_pdf.jpg" data-lightbox-caption="Card Interativo PDF: a cliente recebe pelo WhatsApp, abre o card visual e clica direto no botão para garantir a oferta ou agendar.">
+              <img src="card_interativo_pdf.jpg" alt="Infográfico mostrando os 4 passos do Card Interativo em PDF para o Studio Rayane Medeiros">
+              <div class="pdf-visual-cap">
+                <span><svg class="icon"><use href="#i-search"/></svg> Veja como a cliente recebe e usa o card · Toque para ampliar</span>
+              </div>
+            </div>
+
+            <div class="pdf-campaigns-box">
+              <span class="pdf-campaigns-title">Exemplos de chamadas</span>
+              <div class="pdf-cta-list">
+                <div class="pdf-cta-item featured">
+                  <div class="pdf-cta-info"><strong>Horário especial</strong></div>
+                  <span class="pdf-cta-pill">Quero meu horário</span>
+                </div>
+                <div class="pdf-cta-item">
+                  <div class="pdf-cta-info"><strong>Oferta especial</strong></div>
+                  <span class="pdf-cta-pill">Quero aproveitar</span>
+                </div>
+                <div class="pdf-cta-item">
+                  <div class="pdf-cta-info"><strong>Manutenção e retorno</strong></div>
+                  <span class="pdf-cta-pill">Agendar meu retorno</span>
+                </div>
+              </div>
+              <p class="pdf-closing-note">A cliente entende o convite e chega ao próximo passo com menos etapas.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Visibilidade nas buscas: Google e assistentes de IA -->
+
+
+        <!-- Retorno contínuo -->
+
+      </div>
+    </section>
+
+    <!-- ===== 05 · DO POST AO AGENDAMENTO (bege areia) ===== -->
+    <section class="band sand" id="conversao">
+      <div class="container">
+        <div class="eyebrow rv">05 · Do post ao agendamento</div>
+        <h2 class="section-title split-words">Um caminho simples para a cliente <em>chegar até você.</em></h2>
+        <p class="section-lead rv">Quem vê uma publicação pode conhecer melhor o Studio no site ou, se já decidiu, seguir direto para o WhatsApp. O conteúdo, a página e o atendimento passam a trabalhar juntos.</p>
+
+        <div class="conversion-board rv">
+          <div class="conv-tier-label">1 · Onde a cliente conhece o Studio</div>
+          <div class="conv-sources">
+            <div class="source-node"><div class="source-icon"><svg class="icon"><use href="#i-insta"/></svg></div><b>Instagram</b><span>Posts, Stories e Reels</span></div>
+            <div class="source-node"><div class="source-icon"><svg class="icon"><use href="#i-music"/></svg></div><b>TikTok</b><span>Vídeos e descobertas</span></div>
+            <div class="source-node"><div class="source-icon"><svg class="icon"><use href="#i-search"/></svg></div><b>Google e links</b><span>Busca local e indicações</span></div>
+          </div>
+
+          <div class="svg-connector" aria-hidden="true">
+            <svg viewBox="0 0 320 36" fill="none">
+              <path class="flow" d="M52 2 C52 18, 160 12, 160 30" stroke="currentColor" stroke-width="2"/>
+              <path class="flow" d="M160 2 L160 30" stroke="currentColor" stroke-width="2.2"/>
+              <path class="flow" d="M268 2 C268 18, 160 12, 160 30" stroke="currentColor" stroke-width="2"/>
+              <polygon points="154,28 166,28 160,35" fill="currentColor"/>
+            </svg>
+          </div>
+
+          <div class="cta-pill-node">
+            <b>2 · Próximo passo da publicação</b>
+            <span>“Quero saber mais” · “Consultar horários”</span>
+          </div>
+
+          <div class="svg-connector" aria-hidden="true">
+            <svg viewBox="0 0 320 36" fill="none">
+              <path class="flow" d="M160 2 C160 18, 82 14, 82 30" stroke="currentColor" stroke-width="2.2"/>
+              <path class="flow" d="M160 2 C160 18, 238 14, 238 30" stroke="currentColor" stroke-width="2"/>
+              <polygon points="76,28 88,28 82,35" fill="currentColor"/>
+              <polygon points="232,28 244,28 238,35" fill="currentColor"/>
+            </svg>
+          </div>
+
+          <div class="conv-paths">
+            <div class="hub-path">
+              <span class="path-badge">Caminho principal · conhecer melhor</span>
+              <h3>Página do Studio</h3>
+              <p>Reúne serviços, resultados, diferenciais, endereço e campanhas. A cliente entende as opções antes de iniciar a conversa.</p>
+              <div class="hub-arrow-inline"><svg class="icon"><use href="#i-chat"/></svg><span><strong>➔ WhatsApp:</strong> abre com o assunto escolhido.</span></div>
+            </div>
+            <div class="alt-path">
+              <span class="path-badge">Alternativa · já quer agendar</span>
+              <h3>Conversa direta no WhatsApp</h3>
+              <p>A publicação também pode abrir uma conversa sobre um serviço específico:</p>
+              <div class="wa-preview"><svg class="icon"><use href="#i-chat"/></svg><span>“Olá! Vi o post sobre terapia capilar e quero consultar horários.”</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="routine-card rv">
+          <h3>Sugestões de conteúdo para manter o Studio presente</h3>
+          <div class="routine-grid">
+            <div class="routine-pill"><b>Terça · 18h</b><strong>Experiência real</strong><span>Antes e depois, bastidores e cuidados realizados no Studio.</span></div>
+            <div class="routine-pill"><b>Quinta · 12h</b><strong>Conhecimento</strong><span>Dúvidas comuns e orientações sobre saúde capilar.</span></div>
+            <div class="routine-pill"><b>Sexta · 18h</b><strong>Agenda e novidades</strong><span>Horários disponíveis, novidades e campanhas com convite para conversar.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 06 · PROPOSTA COMERCIAL (Bege claro com destaque vinho e champagne) ===== -->
+    <section class="band proposal-band" id="proposta">
+      <div class="container">
+        <div class="proposal-sheet rv">
+
+          <!-- Cabeçalho editorial + celular transparente -->
+          <div class="prop-hero">
+            <div class="prop-hero-copy">
+              <span class="prop-pill-tag"><svg class="icon"><use href="#i-calendar"/></svg> Etapas do projeto</span>
+              <h2 class="split-words">Como vamos colocar o projeto no ar, <em>etapa por etapa.</em></h2>
+              <p>Você acompanha cada fase e aprova o que será apresentado antes da publicação.</p>
+            </div>
+            <div class="prop-phone-art rv" data-anim="zoom" style="--d:.1s">
+              <img src="image_ffe344db.png" alt="Conceito visual da marca e presença digital no celular" loading="lazy" decoding="async">
+            </div>
+          </div>
+
+          <!-- Cronograma simplificado em 4 etapas (Vertical no celular / 4 colunas no desktop) -->
+          <div class="timeline-grid" aria-label="Cronograma do projeto em 4 etapas">
+            <article class="timeline-step rv">
+              <span class="timeline-num" aria-hidden="true">1</span>
+              <div class="timeline-card">
+                <span class="timeline-days">Dias 1–2</span>
+                <strong class="timeline-title">Compartilhamento dos materiais</strong>
+                <p>Fotos, vídeos, informações dos serviços e referências que o Studio já tem.</p>
+              </div>
+            </article>
+            <article class="timeline-step rv" style="--d:.06s">
+              <span class="timeline-num" aria-hidden="true">2</span>
+              <div class="timeline-card">
+                <span class="timeline-days">Dias 3–5</span>
+                <strong class="timeline-title">Apresentação da identidade visual</strong>
+                <p>Primeira proposta de logomarca e direção visual do site para sua avaliação.</p>
+              </div>
+            </article>
+            <article class="timeline-step rv" style="--d:.12s">
+              <span class="timeline-num" aria-hidden="true">3</span>
+              <div class="timeline-card">
+                <span class="timeline-days">Dias 6–10</span>
+                <strong class="timeline-title">Montagem do site e dos materiais</strong>
+                <p>Desenvolvimento do site e preparação dos 8 modelos de conteúdo com suas orientações de IA.</p>
+              </div>
+            </article>
+            <article class="timeline-step rv" style="--d:.18s">
+              <span class="timeline-num" aria-hidden="true">4</span>
+              <div class="timeline-card">
+                <span class="timeline-days">Dias 11–15</span>
+                <strong class="timeline-title">Revisão e publicação</strong>
+                <p>Revisão dos detalhes, aprovação final e publicação do site.</p>
+              </div>
+            </article>
+          </div>
+          <p class="timeline-note">Previsão de até <strong>15 dias</strong>, conforme o envio dos materiais e as aprovações de cada etapa.</p>
+
+          <!-- Selo Oferta Especial 20% OFF -->
+          <div class="offer-stamp-wrap rv" data-anim="zoom">
+            <div class="offer-stamp">
+              <span class="offer-stamp-pill">Condição especial</span>
+              <div class="offer-stamp-main">
+                <span class="offer-stamp-num">20</span>
+                <div class="offer-stamp-right">
+                  <span class="offer-stamp-pct">%</span>
+                  <span class="offer-stamp-off">OFF</span>
+                </div>
+                <svg class="offer-sparks" viewBox="0 0 28 32" fill="none" aria-hidden="true">
+                  <path d="M5 12L15 3M11 20L24 14" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <p class="offer-stamp-sub">Desconto aplicado ao investimento deste projeto.</p>
+              <svg class="offer-stamp-line" viewBox="0 0 165 8" fill="none" aria-hidden="true">
+                <path d="M3 5.5C45 2 115 1.5 162 4.5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Composição de investimento -->
+          <h3 class="prop-section-label">Investimento do projeto</h3>
+          <div class="prop-ledger rv">
+            <div class="prop-ledger-row">
+              <span>Site do Studio (apresentação e agendamento)</span>
+              <span class="prop-ledger-val">R$ 900,00</span>
+            </div>
+            <div class="prop-ledger-row">
+              <span>Criação da logomarca e identidade visual</span>
+              <span class="prop-ledger-val">R$ 500,00</span>
+            </div>
+            <div class="prop-ledger-row">
+              <span>8 modelos + 8 orientações de IA (5 posts + 3 carrosséis)</span>
+              <span class="prop-included-tag">Incluso</span>
+            </div>
+            <div class="prop-ledger-row">
+              <span>Valor dos itens</span>
+              <span class="prop-ledger-val">R$ 1.400,00</span>
+            </div>
+            <div class="prop-ledger-row">
+              <span>Desconto de 20%</span>
+              <span class="prop-discount-val">- R$ 280,00</span>
+            </div>
+            <div class="prop-ledger-row is-total">
+              <span>Investimento final</span>
+              <strong class="prop-final-amount" data-count-to="1120" data-count-format="brl">R$ 1.120,00</strong>
+            </div>
+          </div>
+
+          <!-- Três cards de pagamento -->
+          <div class="pay-cards rv" aria-label="Condições de pagamento">
+            <div class="pay-tile">
+              <b>40%</b>
+              <span>Na contratação</span>
+              <strong>R$ 448,00</strong>
+            </div>
+            <div class="pay-tile">
+              <b>30%</b>
+              <span>Em 15 dias</span>
+              <strong>R$ 336,00</strong>
+            </div>
+            <div class="pay-tile">
+              <b>30%</b>
+              <span>Em 30 dias</span>
+              <strong>R$ 336,00</strong>
+            </div>
+          </div>
+
+          
+
+          <!-- Banner Bônus Exclusivo PNG com transparência preservada via <picture> -->
+          <div class="proposal-bonus-banner rv">
+            <picture>
+              <source media="(min-width: 720px)" srcset="Banner%20de%20B%C3%B4nus%20Exclusivo.png">
+              <img src="image_230b0e79.png" alt="Bônus Exclusivo: 8 templates + 8 prompts de IA (5 posts + 3 carrosséis)" loading="lazy" decoding="async">
+            </picture>
+          </div>
+
+          <!-- Somente dois botões de ação no encerramento -->
+          <div class="prop-actions">
+            <a href="https://wa.me/5582981457117?text=Ol%C3%A1%2C%20Ericson!%20Analisei%20a%20proposta%20do%20Studio%20Rayane%20Medeiros%20no%20valor%20final%20de%20R%24%201.120%2C00%20(40%25%20na%20contrata%C3%A7%C3%A3o%20%2B%2030%25%20em%2015%20dias%20%2B%2030%25%20em%2030%20dias)%20e%20quero%20aprovar%20a%20proposta!" target="_blank" rel="noopener" class="btn-primary"><svg class="icon"><use href="#i-check"/></svg> Aprovar proposta</a>
+            <a href="https://wa.me/5582981457117?text=Ol%C3%A1%2C%20Ericson!%20Vi%20a%20proposta%20do%20Studio%20Rayane%20Medeiros%20e%20gostaria%20de%20conversar%20pelo%20WhatsApp." target="_blank" rel="noopener" class="btn-secondary"><svg class="icon"><use href="#i-chat"/></svg> Falar pelo WhatsApp</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <img src="e72_logo_transparente_alta_resolucao.png" alt="Logo e72 Negócios, Dados e Soluções Digitais" class="footer-logo">
+      <div class="footer-copy"><strong>Proposta de Ericson Tenório (e72) para Studio Rayane Medeiros</strong> · Campina Grande - PB · 03 de dezembro de 2026.</div>
+    </div>
+  </footer>
+
+  <a href="#proposta" class="float-cta" id="floatCta"><i></i> Ver investimento · 20% OFF</a>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualização ampliada">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">✕</button>
+    <img id="lightboxImg" src="" alt="Visualização ampliada">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script>
+    (function () {
+      const WHATSAPP_TARGET = '5582981457117';
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const $ = id => document.getElementById(id);
+
+      /* ---------- Texto surgindo palavra por palavra ---------- */
+      function splitWords(el) {
+        let i = 0;
+        (function walk(node) {
+          [...node.childNodes].forEach(ch => {
+            if (ch.nodeType === 3) {
+              const frag = document.createDocumentFragment();
+              ch.textContent.split(/(\s+)/).forEach(part => {
+                if (!part) return;
+                if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+                const w = document.createElement('span'); w.className = 'w';
+                const s = document.createElement('span'); s.textContent = part; s.style.setProperty('--i', i++);
+                w.appendChild(s); frag.appendChild(w);
+              });
+              node.replaceChild(frag, ch);
+            } else if (ch.nodeType === 1) { walk(ch); }
+          });
+        })(el);
+      }
+      document.querySelectorAll('.split-words').forEach(splitWords);
+
+      /* ---------- Contadores ---------- */
+      function fmt(v, f) {
+        if (f === 'pt') return v.toLocaleString('pt-BR');
+        if (f === 'brl') return 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        return String(v);
+      }
+      function animateCounter(el) {
+        const target = parseFloat(el.getAttribute('data-count-to'));
+        const f = el.getAttribute('data-count-format');
+        if (isNaN(target)) return;
+        if (reduce || target === 0) { el.textContent = fmt(target, f); return; }
+        const dur = 1150, t0 = performance.now();
+        (function step(now) {
+          const p = Math.min((now - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmt(Math.round(e * target), f);
+          if (p < 1) requestAnimationFrame(step); else el.textContent = fmt(target, f);
+        })(t0);
+      }
+
+      /* ---------- Observadores ---------- */
+      const reveals = document.querySelectorAll('.rv, .split-words');
+      const counters = document.querySelectorAll('[data-count-to]');
+      if ('IntersectionObserver' in window && !reduce) {
+        const io = new IntersectionObserver((es, o) => es.forEach(en => {
+          if (en.isIntersecting) { en.target.classList.add('is-visible'); o.unobserve(en.target); }
+        }), { threshold: 0.1, rootMargin: '0px 0px -24px 0px' });
+        reveals.forEach(el => { if (el.id === 'heroTitle') setTimeout(() => el.classList.add('is-visible'), 120); else io.observe(el); });
+
+        const co = new IntersectionObserver((es, o) => es.forEach(en => {
+          if (en.isIntersecting) { animateCounter(en.target); o.unobserve(en.target); }
+        }), { threshold: 0.35 });
+        counters.forEach(el => co.observe(el));
+      } else {
+        reveals.forEach(el => el.classList.add('is-visible'));
+        counters.forEach(animateCounter);
+      }
+
+      /* ---------- Menu mobile ---------- */
+      const menuToggle = $('menuToggle'), mobileMenu = $('mobileMenu');
+      function setMenu(open) {
+        menuToggle.classList.toggle('active', open);
+        mobileMenu.classList.toggle('open', open);
+        document.body.classList.toggle('menu-open', open);
+        menuToggle.setAttribute('aria-expanded', String(open));
+        mobileMenu.setAttribute('aria-hidden', String(!open));
+      }
+      menuToggle.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
+      document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => setMenu(false)));
+
+      /* ---------- Scroll-Spy & Floating CTA Inteligente ---------- */
+      const tracked = ['abertura', 'diagnostico', 'evolucao', 'tecnologia', 'exemplos', 'bonus', 'recursos', 'conversao', 'proposta'];
+      const names = { abertura: 'Início', diagnostico: 'O Studio', evolucao: 'Próximo passo', tecnologia: 'Presença digital', exemplos: 'Exemplos', bonus: 'Materiais', recursos: 'Recursos', conversao: 'Agendamento', proposta: 'Investimento' };
+      const navLinks = document.querySelectorAll('.nav-desktop a, .mobile-nav-links a');
+      const nowLabel = $('nowLabel'), progress = $('progress'), floatCta = $('floatCta'), closing = $('proposta'), hero = $('abertura');
+      let currentId = '';
+
+      function setActive(id) {
+        if (id === currentId) return;
+        currentId = id;
+        navLinks.forEach(a => {
+          const on = a.getAttribute('href') === '#' + id;
+          a.classList.toggle('active', on);
+          if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+        });
+        if (nowLabel) {
+          nowLabel.textContent = names[id] || '';
+          nowLabel.style.animation = 'none'; void nowLabel.offsetWidth; nowLabel.style.animation = '';
+        }
+      }
+      navLinks.forEach(a => a.addEventListener('click', () => {
+        const h = a.getAttribute('href'); if (h && h.startsWith('#')) setActive(h.slice(1));
+      }));
+
+      let ticking = false;
+      function onScroll() {
+        ticking = false;
+        let cur = 'abertura';
+        for (const id of tracked) {
+          const el = $(id);
+          if (el && el.getBoundingClientRect().top <= 145) cur = id;
+        }
+        setActive(cur);
+
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        progress.style.setProperty('--p', (max > 0 ? Math.min(window.scrollY / max, 1) * 100 : 0) + '%');
+
+        if (floatCta && closing && hero) {
+          const pastHero = hero.getBoundingClientRect().bottom < 20;
+          const inClosing = closing.getBoundingClientRect().top < window.innerHeight * 0.72;
+          floatCta.classList.toggle('show', pastHero && !inClosing);
+        }
+      }
+      window.addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+      window.addEventListener('resize', onScroll);
+      onScroll();
+
+      /* ---------- Site rolando sozinho ---------- */
+      const siteView = $('siteView'), siteImg = $('siteImg');
+      function setupSite() {
+        if (!siteView || !siteImg || !siteImg.naturalHeight) return;
+        const dist = Math.max(0, siteImg.getBoundingClientRect().height - siteView.clientHeight);
+        siteView.style.setProperty('--dist', dist + 'px');
+        siteView.style.setProperty('--dur', Math.max(14, Math.round(dist / 38)) + 's');
+      }
+      if (siteImg) {
+        if (siteImg.complete) setupSite(); else siteImg.addEventListener('load', setupSite);
+        window.addEventListener('resize', setupSite);
+        if ('IntersectionObserver' in window && !reduce) {
+          new IntersectionObserver(es => es.forEach(en => { siteView.classList.toggle('go', en.isIntersecting); if (en.isIntersecting) setupSite(); }), { threshold: 0.3 }).observe(siteView);
+        }
+      }
+
+      /* ---------- Comparador Antes/Depois (Cabelo, Sobrancelha, Unhas) ---------- */
+      const baData = {
+        cabelo: {
+          before: 'cabelo_antes.jpg',
+          after: 'cabelo_depois.jpg',
+          caption: 'Terapia capilar e alinhamento: brilho, maciez e controle de frizz.'
+        },
+        sobrancelha: {
+          before: 'sobrancelha_antes.jpg',
+          after: 'sobrancelha_depois.jpg',
+          caption: 'Design de sobrancelhas: simetria, definição e realce do olhar.'
+        },
+        unhas: {
+          before: 'unhas_antes.jpg',
+          after: 'unhas_depois.jpg',
+          caption: 'Manicure e alongamento: acabamento natural, brilho e cuidado.'
+        }
+      };
+      const ba = $('ba'), baBeforeImg = $('baBeforeImg'), baAfterImg = $('baAfterImg'), baCap = $('baCaptionLive');
+      let pos = 50, dragging = false, auto = null;
+
+      function setPos(p) {
+        pos = Math.max(2, Math.min(98, p));
+        ba.style.setProperty('--pos', pos + '%');
+        ba.setAttribute('aria-valuenow', Math.round(pos));
+      }
+
+      function demoSweep() {
+        if (reduce || !ba) return;
+        if (auto) cancelAnimationFrame(auto);
+        const keys = [[0, 50], [700, 18], [1800, 82], [2700, 50]];
+        const t0 = performance.now();
+        (function tick(now) {
+          const t = now - t0;
+          for (let i = 0; i < keys.length - 1; i++) {
+            const [ta, pa] = keys[i], [tb, pb] = keys[i + 1];
+            if (t >= ta && t <= tb) { const k = (t - ta) / (tb - ta); setPos(pa + (pb - pa) * (k * k * (3 - 2 * k))); break; }
+          }
+          if (t < keys[keys.length - 1][0]) auto = requestAnimationFrame(tick); else auto = null;
+        })(t0);
+      }
+
+      document.querySelectorAll('.ba-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-ba-key');
+          const d = baData[key];
+          if (!d) return;
+          document.querySelectorAll('.ba-tab').forEach(b => {
+            const on = b === btn;
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-selected', String(on));
+          });
+          baBeforeImg.src = d.before;
+          baAfterImg.src = d.after;
+          baCap.textContent = d.caption;
+          demoSweep();
+        });
+      });
+
+      if (ba) {
+        function fromEvent(e) {
+          const r = ba.getBoundingClientRect();
+          setPos(((e.clientX - r.left) / r.width) * 100);
+        }
+        function stopAuto() { if (auto) { cancelAnimationFrame(auto); auto = null; } ba.classList.add('touched'); }
+        ba.addEventListener('pointerdown', e => { stopAuto(); dragging = true; try { ba.setPointerCapture(e.pointerId); } catch (_) {} fromEvent(e); });
+        ba.addEventListener('pointermove', e => { if (dragging) fromEvent(e); });
+        ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(ev => ba.addEventListener(ev, () => { dragging = false; }));
+        ba.addEventListener('keydown', e => {
+          if (e.key === 'ArrowLeft') { stopAuto(); setPos(pos - 5); e.preventDefault(); }
+          if (e.key === 'ArrowRight') { stopAuto(); setPos(pos + 5); e.preventDefault(); }
+        });
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver((es, o) => es.forEach(en => { if (en.isIntersecting) { setTimeout(demoSweep, 350); o.disconnect(); } }), { threshold: 0.55 }).observe(ba);
+        }
+      }
+
+      /* ---------- Lightbox ---------- */
+      const lb = $('lightbox'), lbImg = $('lightboxImg'), lbCap = $('lightboxCaption');
+      function closeLb() { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); document.body.classList.remove('lightbox-open'); }
+      document.querySelectorAll('[data-lightbox-src]').forEach(card => card.addEventListener('click', () => {
+        const src = card.getAttribute('data-lightbox-src'); if (!src) return;
+        lbImg.src = src; lbCap.textContent = card.getAttribute('data-lightbox-caption') || '';
+        lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false'); document.body.classList.add('lightbox-open');
+      }));
+      $('lightboxClose').addEventListener('click', closeLb);
+      lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') { if (lb.classList.contains('open')) closeLb(); if (mobileMenu.classList.contains('open')) setMenu(false); }
+      });
+
+      /* ---------- Copiar prompt ---------- */
+      const cpBtn = $('copyPromptBtn'), cpText = $('promptExampleText');
+      async function copyText(t) {
+        try { await navigator.clipboard.writeText(t); }
+        catch (e) { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
+      }
+      if (cpBtn && cpText) cpBtn.addEventListener('click', async () => {
+        await copyText(cpText.textContent.trim());
+        cpBtn.textContent = 'Prompt copiado ✓';
+        setTimeout(() => { cpBtn.textContent = 'Copiar exemplo'; }, 2200);
+      });
+
+      /* ---------- Provas reais do Google (Seção 04) ---------- */
+      const googleProofData = {
+        bairro: {
+          img: 'exemplo_google_bairro.jpg',
+          query: '“salão de beleza Santa Cruz, Campina Grande”',
+          caption: 'Nesta busca, outros salões aparecem no mapa com opções de site e rota. A proposta é criar uma página para apresentar o Studio e facilitar que ele seja encontrado.'
+        },
+        nome: {
+          img: 'exemplo_google_nome.jpg',
+          query: '“salão de beleza Santa Cruz · studio rayane medeiros”',
+          caption: 'Ao pesquisar pelo nome do Studio, outros resultados ocupam o espaço de destaque. Uma página própria ajuda a apresentar as informações oficiais do negócio.'
+        }
+      };
+      const googleTabs = [...document.querySelectorAll('#googleTabs .google-tab')];
+      const gBox = $('googleProofBox'), gImg = $('googleProofImg'), gQ = $('googleSearchQuery'), gCap = $('googleProofCaption');
+      if (googleTabs.length && gBox && gImg) {
+        googleTabs.forEach(btn => btn.addEventListener('click', () => {
+          const d = googleProofData[btn.dataset.gKey]; if (!d) return;
+          googleTabs.forEach(t => { const on = t === btn; t.classList.toggle('active', on); t.setAttribute('aria-selected', on ? 'true' : 'false'); });
+          gImg.src = d.img;
+          if (gQ) gQ.textContent = d.query;
+          if (gCap) gCap.textContent = d.caption;
+          gBox.setAttribute('data-lightbox-src', d.img);
+          gBox.setAttribute('data-lightbox-caption', 'Exemplo de busca no Google: ' + d.query + ' — ' + d.caption);
+        }));
+      }
+
+      /* ---------- Carrossel de depoimentos ---------- */
+      const testiTrack = $('testiTrack'), testiBox = $('testiCarousel');
+      const testiDots = [...document.querySelectorAll('#testiDots .testi-dot')];
+      if (testiTrack && testiDots.length) {
+        let tIdx = 0, tTimer = null, startX = 0;
+        const goTesti = (idx) => {
+          tIdx = (idx + testiDots.length) % testiDots.length;
+          testiTrack.style.transform = 'translateX(-' + (tIdx * 100) + '%)';
+          testiDots.forEach((d, i) => d.classList.toggle('active', i === tIdx));
+        };
+        const stopAuto = () => { if (tTimer) { clearInterval(tTimer); tTimer = null; } };
+        const startAuto = () => {
+          if (reduce) return;
+          stopAuto();
+          tTimer = setInterval(() => goTesti(tIdx + 1), 4600);
+        };
+        testiDots.forEach(d => d.addEventListener('click', () => { goTesti(Number(d.dataset.slide) || 0); startAuto(); }));
+        $('testiPrev')?.addEventListener('click', () => { goTesti(tIdx - 1); startAuto(); });
+        $('testiNext')?.addEventListener('click', () => { goTesti(tIdx + 1); startAuto(); });
+        testiBox?.addEventListener('mouseenter', stopAuto);
+        testiBox?.addEventListener('mouseleave', startAuto);
+        testiBox?.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; stopAuto(); }, { passive: true });
+        testiBox?.addEventListener('touchend', (e) => {
+          const dx = e.changedTouches[0].clientX - startX;
+          if (Math.abs(dx) > 40) goTesti(dx < 0 ? tIdx + 1 : tIdx - 1);
+          startAuto();
+        }, { passive: true });
+        startAuto();
+      }
+    })();
+  </script>
+</body>
+</html>
